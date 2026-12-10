@@ -1,0 +1,91 @@
+gene,direction,compartment,description,untreated_log_expr,global_mean_log_expr,predicted_log_expr,delta_log_expr,pct_change,fold_change
+CCPG1,UP,cytoplasm,Cell Cycle Progression 1,0.2460,0.3450,1.0050,0.7596,113.74,2.1374
+DDIT4,UP,cytoplasm,DNA Damage Inducible Transcript 4,0.0000,0.0680,0.7200,0.7196,105.36,2.0536
+SLC3A2,UP,surface,CD98 Amino-Acid Transporter,0.8720,1.0380,1.6880,0.8156,126.05,2.2605
+PHGDH,UP,cytoplasm,Phosphoglycerate Dehydrogenase,0.6070,0.6460,1.2880,0.6808,97.55,1.9755
+RGS16,UP,cytoplasm,Regulator of G Protein Signaling 16,0.0000,0.1150,0.7400,0.7399,109.57,2.0957
+TRIB3,UP,nucleus,Tribbles Pseudokinase 3,0.4430,0.4880,1.1040,0.6618,93.83,1.9383
+ERP29,UP,cytoplasm,Endoplasmic Reticulum Protein 29,1.4020,1.3400,1.9540,0.5524,73.74,1.7374
+DDIT3,UP,nucleus,CHOP ER-Stress Factor (DDIT3),0.4430,0.6500,1.2440,0.8010,122.78,2.2278
+MAP1B,UP,cytoplasm,Microtubule Associated Protein 1B,0.2460,0.2740,0.8680,0.6227,86.40,1.8640
+COLGALT2,UP,nucleus,Collagen betagalactosyltransferase 2,0.0000,0.0670,0.6490,0.6490,91.36,1.9136
+IGFBP2,UP,cytoplasm,Insulin Like Growth Factor Binding,0.4430,0.5230,1.1010,0.6585,93.19,1.9319
+WARS1,UP,cytoplasm,tryptophanyl-tRNA Synthetase 1,0.8720,0.9130,1.4720,0.5997,82.16,1.8216
+ANXA3,UP,surface,Annexin A3,0.2460,0.3130,0.8300,0.5839,79.30,1.7930
+RTN4,UP,cytoplasm,Reticulon 4,1.6440,1.6490,2.1620,0.5174,67.77,1.6777
+BTG1,UP,nucleus,BTG1 Anti-Proliferation Brake,0.8720,1.1650,1.6700,0.7980,122.11,2.2211
+EIF1,UP,cytoplasm,Translation Factor 1,2.3480,2.4440,2.9450,0.5972,81.70,1.8170
+PRDX5,UP,cytoplasm,Peroxiredoxin 5,1.2550,1.3430,1.8250,0.5704,76.90,1.7690
+NIBAN1,UP,cytoplasm,Niban Apoptosis Regulator 1,0.0000,0.0380,0.5190,0.5188,68.00,1.6800
+TES,UP,cytoplasm,Testin LIM Domain Protein,0.0000,0.0460,0.5260,0.5257,69.16,1.6916
+S100A11,UP,cytoplasm,S100A11 Calcium Membrane Linker,1.0820,1.2350,1.7100,0.6284,87.46,1.8746
+EDF1,UP,cytoplasm,Endothelial Differentiation Related,1.3310,1.3590,1.8210,0.4904,63.30,1.6330
+ANAPC16,UP,cytoplasm,Anaphase Promoting Complex Subunit 16,0.2460,0.3330,0.7870,0.5410,71.77,1.7177
+TCEA1,UP,nucleus,Transcription Elongation Factor A1,1.6970,1.7570,2.2050,0.5086,66.30,1.6630
+GDF15,UP,cytoplasm,Growth Differentiation Factor 15,0.0000,0.1320,0.5760,0.5756,77.82,1.7782
+ATF5,UP,nucleus,Activating Transcription Factor 5,0.0000,0.0470,0.4910,0.4910,63.39,1.6339
+UNC5B,UP,surface,Unc-5 Netrin Receptor B,0.0000,0.0260,0.4660,0.4657,59.31,1.5931
+FTH1,UP,cytoplasm,Ferritin Heavy-Chain Iron Cage,3.9450,4.1020,4.5380,0.5929,80.92,1.8092
+IDH1,UP,cytoplasm,Isocitrate Dehydrogenase (NADP(+)) 1,0.0000,0.0140,0.4490,0.4493,56.72,1.5672
+EIF4EBP1,UP,cytoplasm,Translation Factor 4E Binding,1.4680,1.4130,1.8430,0.3747,45.46,1.4546
+PPDPF,UP,cytoplasm,Pancreatic Progenitor Cell,1.6970,1.7640,2.1940,0.4974,64.44,1.6444
+TNFSF10,UP,cytoplasm,TNF Superfamily Member 10,0.2460,0.3060,0.7280,0.4822,61.96,1.6196
+PIM1,UP,cytoplasm,Pim-1 Signaling Regulator,0.6070,0.6640,1.0770,0.4693,59.89,1.5989
+TXNIP,UP,cytoplasm,Glucose Uptake Brake TXNIP,0.4430,0.7450,1.1470,0.7045,102.28,2.0228
+GARS1,UP,cytoplasm,glycyl-tRNA Synthetase 1,1.2550,1.2200,1.6200,0.3657,44.15,1.4415
+XBP1,UP,cytoplasm,X-box Binding Protein 1,0.4430,0.4150,0.8080,0.3653,44.09,1.4409
+GYPC,UP,surface,Glycophorin C Membrane Coat,1.3310,1.3490,1.7380,0.4074,50.29,1.5029
+EIF1B,UP,cytoplasm,Translation Factor 1B,0.6070,0.7060,1.0850,0.4781,61.30,1.6130
+GHITM,UP,cytoplasm,Growth Hormone Inducible,1.8820,1.9090,2.2860,0.4034,49.69,1.4969
+METTL23,UP,cytoplasm,"Methyltransferase 23, Arginine",0.4430,0.4910,0.8650,0.4219,52.49,1.5249
+MTHFD2,UP,cytoplasm,Methylenetetrahydrofolate,1.5300,1.5010,1.8740,0.3436,41.00,1.4100
+LMO4,UP,nucleus,LIM Domain Only 4,0.2460,0.3230,0.6940,0.4480,56.52,1.5652
+ATF4,UP,nucleus,Activating Transcription Factor 4,1.2550,1.2970,1.6640,0.4091,50.55,1.5055
+BEX2,UP,cytoplasm,Brain Expressed X-linked 2,0.2460,0.3230,0.6880,0.4427,55.69,1.5569
+LAPTM4B,UP,cytoplasm,Lysosomal Protein Transmembrane 4 Beta,1.7460,1.7980,2.1390,0.3928,48.11,1.4811
+TPT1,UP,cytoplasm,Tumor Protein,3.6460,3.6970,4.0240,0.3778,45.91,1.4591
+APOE,DOWN,cytoplasm,Apolipoprotein E,2.7400,2.8450,2.0350,-0.7043,-50.55,0.4945
+H1-2,DOWN,nucleus,Linker Histone H1.2,2.4000,2.2730,1.4660,-0.9341,-60.71,0.3929
+MARCKSL1,DOWN,surface,MARCKS Like 1,2.2940,2.1820,1.3990,-0.8945,-59.12,0.4088
+MT-ND4L,DOWN,cytoplasm,Mitochondrially Encoded,2.3750,2.2170,1.4460,-0.9282,-60.47,0.3953
+MYL4,DOWN,surface,Myosin Light Chain 4,1.4020,1.3710,0.6240,-0.7782,-54.08,0.4592
+PEBP1,DOWN,cytoplasm,Phosphatidylethanolamine Binding,2.3750,2.2510,1.5060,-0.8688,-58.05,0.4195
+HSP90B1,DOWN,cytoplasm,Grp94 Folding Chaperone,2.3750,2.2430,1.5090,-0.8651,-57.90,0.4210
+CKB,DOWN,cytoplasm,Creatine Kinase B,2.0390,1.8950,1.1750,-0.8645,-57.87,0.4213
+HEATR1,DOWN,nucleus,HEAT Repeat Containing 1,1.3310,1.2470,0.5440,-0.7874,-54.50,0.4550
+HSPE1,DOWN,cytoplasm,HSP10 Mitochondrial Co-Chaperone,3.0340,2.7970,2.1300,-0.9037,-59.49,0.4051
+NCL,DOWN,nucleus,Nucleolin Ribosome Hub,3.3910,3.1890,2.5240,-0.8666,-57.96,0.4204
+NOP16,DOWN,nucleus,Nucleolar 60S Factor NOP16,1.2550,1.1420,0.4820,-0.7729,-53.83,0.4617
+PTMA,DOWN,nucleus,Prothymosin-Alpha Chromatin,3.8720,3.6130,2.9540,-0.9182,-60.08,0.3992
+APOC1,DOWN,cytoplasm,Apolipoprotein C1,2.0390,1.9700,1.3140,-0.7255,-51.59,0.4841
+HSPD1,DOWN,cytoplasm,HSP60 Mitochondrial Chaperone,3.4090,3.1890,2.5430,-0.8661,-57.94,0.4206
+TOMM40,DOWN,cytoplasm,Mitochondrial Import Pore,2.0020,1.8890,1.2500,-0.7525,-52.88,0.4712
+HMGB1,DOWN,nucleus,High Mobility Group Box 1,3.1230,2.9740,2.3390,-0.7842,-54.35,0.4565
+HMGA1,DOWN,nucleus,HMGA1 Chromatin Architect,3.0600,2.9170,2.2990,-0.7612,-53.29,0.4671
+CCT6A,DOWN,cytoplasm,Chaperonin Containing TCP1 Subunit 6A,2.3480,2.2260,1.6100,-0.7381,-52.20,0.4780
+HSPA8,DOWN,cytoplasm,HSC70 Constitutive Chaperone,2.9050,2.6780,2.0800,-0.8248,-56.17,0.4383
+HSP90AB1,DOWN,cytoplasm,HSP90-Beta Folding Chaperone,3.7690,3.6330,3.0530,-0.7161,-51.13,0.4887
+MIF,DOWN,surface,MIF Secreted Cytokine Signal,2.8090,2.6320,2.0600,-0.7490,-52.72,0.4728
+HSP90AA1,DOWN,cytoplasm,HSP90-Alpha Chaperone,3.4540,3.3180,2.7540,-0.7006,-50.37,0.4963
+CALR,DOWN,surface,Calreticulin 'Eat-Me' Flag,2.5630,2.4310,1.8710,-0.6923,-49.96,0.5004
+LRPPRC,DOWN,cytoplasm,Leucine Rich Pentatricopeptide,1.7940,1.6820,1.1230,-0.6707,-48.86,0.5114
+GAPDH,DOWN,cytoplasm,GAPDH Glycolytic Dehydrogenase,3.4270,3.2750,2.7170,-0.7099,-50.83,0.4917
+SRSF2,DOWN,nucleus,Serine and Arginine Rich RNA,2.1420,2.0030,1.4530,-0.6893,-49.81,0.5019
+GAL,DOWN,surface,Galanin Secreted Neuropeptide,1.3310,1.1490,0.5990,-0.7323,-51.92,0.4808
+PABPC4,DOWN,cytoplasm,mRNA Poly(A) Stabilizer,1.7460,1.6250,1.0900,-0.6562,-48.12,0.5188
+TOMM5,DOWN,cytoplasm,Translocase of Outer Mitochondrial,1.8820,1.7390,1.2120,-0.6704,-48.85,0.5115
+H2AZ1,DOWN,nucleus,Variant Histone H2A.Z,3.2920,3.1010,2.5900,-0.7019,-50.44,0.4956
+H2BC11,DOWN,nucleus,H2B Clustered Histone 11,1.2550,1.2020,0.7030,-0.5520,-42.42,0.5758
+GP1BB,DOWN,surface,Glycoprotein Ib-Beta Receptor,3.0340,2.8630,2.3660,-0.6680,-48.73,0.5127
+NOLC1,DOWN,nucleus,Nucleolar Scaffold NOLC1,1.7940,1.6320,1.1380,-0.6558,-48.10,0.5190
+ISOC2,DOWN,cytoplasm,Isochorismatase Domain Containing 2,1.3310,1.1860,0.6940,-0.6366,-47.09,0.5291
+KCNH2,DOWN,surface,Potassium Voltage-gated Channel,1.0820,0.9540,0.4640,-0.6175,-46.07,0.5393
+SLC43A3,DOWN,surface,SLC43A3 Transporter,1.2550,1.1800,0.7030,-0.5517,-42.40,0.5760
+PHB1,DOWN,cytoplasm,Prohibitin 1,2.1420,2.0000,1.5360,-0.6066,-45.48,0.5452
+BAG2,DOWN,cytoplasm,BAG Cochaperone 2,1.2550,1.1760,0.7140,-0.5401,-41.73,0.5827
+PAICS,DOWN,cytoplasm,Purine Synthesis Enzyme PAICS,2.0750,1.9210,1.4620,-0.6125,-45.80,0.5420
+XRCC5,DOWN,nucleus,X-ray Repair Cross Complementing 5,2.2060,2.1450,1.6880,-0.5171,-40.38,0.5962
+HSPA1A,DOWN,cytoplasm,Heat Shock Protein Family A Member 1A,0.8720,0.8090,0.3580,-0.5141,-40.20,0.5980
+CCT3,DOWN,cytoplasm,Chaperonin Containing TCP1 Subunit 3,2.5190,2.4360,1.9880,-0.5310,-41.20,0.5880
+RPS26,DOWN,cytoplasm,Ribosomal Subunit S26,2.5410,2.4270,1.9830,-0.5578,-42.75,0.5725
+PRKAR2B,DOWN,cytoplasm,Protein Kinase cAMP-dependent Type,1.8390,1.6740,1.2300,-0.6088,-45.60,0.5440

@@ -1,0 +1,91 @@
+gene,direction,compartment,description,untreated_log_expr,global_mean_log_expr,predicted_log_expr,delta_log_expr,pct_change,fold_change
+AHNAK,UP,cytoplasm,AHNAK Nucleoprotein,0.4740,0.4680,0.7730,0.2993,34.89,1.3489
+GPRC5A,UP,cytoplasm,G Protein-coupled Receptor Class C,0.6060,0.5960,0.9000,0.2939,34.16,1.3416
+ERRFI1,UP,cytoplasm,ERBB Receptor Feedback Inhibitor 1,0.2650,0.2820,0.5730,0.3082,36.10,1.3610
+MCL1,UP,cytoplasm,"MCL1 Apoptosis Regulator, BCL2",0.4260,0.4520,0.7390,0.3140,36.89,1.3689
+DGKD,UP,cytoplasm,Diacylglycerol Kinase Delta,0.6660,0.6700,0.9560,0.2899,33.63,1.3363
+AXL,UP,surface,AXL Receptor Tyrosine Kinase,0.2930,0.2980,0.5810,0.2878,33.35,1.3335
+KLF7,UP,nucleus,KLF Transcription Factor 7,0.3750,0.3820,0.6610,0.2862,33.14,1.3314
+ITGB5,UP,surface,Integrin Subunit Beta 5,0.1410,0.1390,0.4070,0.2654,30.40,1.3040
+KDM7A,UP,nucleus,Lysine Demethylase 7A,0.3210,0.3250,0.5890,0.2676,30.68,1.3068
+PFKP,UP,cytoplasm,"Phosphofructokinase, Platelet",0.2050,0.2080,0.4710,0.2661,30.49,1.3049
+PLOD2,UP,cytoplasm,Collagen Cross-Linking Enzyme,0.4500,0.4690,0.7280,0.2784,32.10,1.3210
+MICAL2,UP,cytoplasm,Microtubule Associated,0.1730,0.1660,0.4200,0.2470,28.02,1.2802
+MTCL1,UP,cytoplasm,Microtubule Crosslinking Factor 1,0.2650,0.2560,0.5110,0.2458,27.86,1.2786
+LAMC1,UP,cytoplasm,Laminin Subunit Gamma 1,0.2930,0.3130,0.5600,0.2666,30.55,1.3055
+FRMD6,UP,cytoplasm,FERM Domain Containing 6,0.2050,0.2010,0.4470,0.2421,27.39,1.2739
+PYGL,UP,cytoplasm,Glycogen Phosphorylase L,0.2650,0.2520,0.4930,0.2286,25.68,1.2568
+FLNB,UP,surface,Filamin B,0.9950,0.9840,1.2220,0.2271,25.50,1.2550
+RPH3AL,UP,cytoplasm,Rabphilin 3A Like (without C2 Domains),0.1410,0.1380,0.3720,0.2305,25.92,1.2592
+RUNX1,UP,nucleus,RUNX Family Transcription Factor 1,0.2050,0.2080,0.4410,0.2365,26.68,1.2668
+BACE2,UP,cytoplasm,Beta-secretase 2,0.2650,0.2600,0.4920,0.2270,25.48,1.2548
+SHB,UP,cytoplasm,SH2 Domain Containing Adaptor,0.4260,0.4440,0.6730,0.2477,28.11,1.2811
+LTBP4,UP,cytoplasm,Latent Transforming Growth Factor,0.2350,0.2320,0.4560,0.2204,24.66,1.2466
+CAPRIN2,UP,cytoplasm,Caprin Family Member 2,0.1080,0.1230,0.3450,0.2376,26.82,1.2682
+PFKFB3,UP,nucleus,6-phosphofructo-2-kinase/fructose-2,0.2650,0.2880,0.5070,0.2420,27.38,1.2738
+SP3,UP,nucleus,Sp3 Transcription Factor,0.3210,0.3170,0.5340,0.2125,23.68,1.2368
+TBC1D22A,UP,cytoplasm,TBC1 Domain Family Member 22A,0.4000,0.3820,0.5910,0.1909,21.03,1.2103
+CYFIP1,UP,cytoplasm,Cytoplasmic FMR1 Interacting Protein 1,0.2650,0.2580,0.4590,0.1947,21.49,1.2149
+MYH9,UP,cytoplasm,Myosin-IIA Contractile Motor,0.4260,0.5670,0.7680,0.3427,40.87,1.4087
+STEAP3,UP,cytoplasm,STEAP3 Metalloreductase,0.0370,0.0380,0.2380,0.2009,22.25,1.2225
+MSN,UP,surface,Moesin,0.4000,0.4360,0.6340,0.2337,26.33,1.2633
+AHNAK2,UP,cytoplasm,AHNAK Nucleoprotein 2,0.1730,0.1880,0.3850,0.2118,23.59,1.2359
+CDH4,UP,surface,Cadherin 4,0.2350,0.2320,0.4280,0.1932,21.31,1.2131
+SMAD3,UP,nucleus,TGF-Beta Nuclear Regulator,1.3160,1.3530,1.5480,0.2324,26.16,1.2616
+SMYD3,UP,nucleus,SET and MYND Domain Containing 3,0.5420,0.5230,0.7170,0.1747,19.09,1.1909
+NRXN3,UP,cytoplasm,Neurexin 3,0.1410,0.1390,0.3280,0.1869,20.55,1.2055
+SLC35F5,UP,surface,Solute Carrier Family 35 Member F5,0.2930,0.3070,0.4920,0.1986,21.97,1.2197
+LOXL2,UP,nucleus,Lysyl Oxidase Like 2,0.6060,0.5940,0.7790,0.1730,18.89,1.1889
+JAG1,UP,cytoplasm,Jagged Canonical Notch Ligand 1,0.0730,0.0820,0.2660,0.1934,21.34,1.2134
+MLKL,UP,surface,Mixed Lineage Kinase Domain Like,0.0730,0.0790,0.2620,0.1888,20.78,1.2078
+MT-ND6,UP,cytoplasm,Mitochondrial Complex I (ND6),0.1730,0.2240,0.4060,0.2329,26.23,1.2623
+AGFG1,UP,cytoplasm,ArfGAP with FG Repeats 1,0.5200,0.5270,0.7090,0.1890,20.80,1.2080
+DYNC1H1,UP,cytoplasm,Dynein Cytoplasmic 1 Heavy Chain 1,0.5640,0.5990,0.7800,0.2165,24.17,1.2417
+GALNT18,UP,cytoplasm,N-acetylgalactosaminyltransferase 18,0.0730,0.0720,0.2500,0.1774,19.41,1.1941
+UBR4,UP,nucleus,Ubiquitin Protein Ligase E3,0.3210,0.3440,0.5180,0.1969,21.76,1.2176
+ANKRD36,UP,cytoplasm,Ankyrin Repeat Domain 36,0.3210,0.3410,0.5130,0.1918,21.14,1.2114
+FTL,DOWN,cytoplasm,Ferritin Light-Chain Iron Cage,1.2310,1.2600,0.8590,-0.3717,-31.04,0.6896
+GAPDH,DOWN,cytoplasm,GAPDH Glycolytic Dehydrogenase,1.5180,1.4030,1.0030,-0.5147,-40.23,0.5977
+EIF1,DOWN,cytoplasm,Translation Factor 1,1.0360,1.0830,0.7120,-0.3243,-27.70,0.7230
+FTH1,DOWN,cytoplasm,Ferritin Heavy-Chain Iron Cage,0.9950,1.0050,0.6550,-0.3401,-28.83,0.7117
+TPT1,DOWN,cytoplasm,Tumor Protein,0.8280,0.8210,0.4950,-0.3329,-28.32,0.7168
+RPS19,DOWN,cytoplasm,Ribosomal Subunit S19,0.9220,0.9530,0.6380,-0.2842,-24.74,0.7526
+TKT,DOWN,nucleus,Transketolase,0.7590,0.7550,0.4550,-0.3038,-26.20,0.7380
+SAT1,DOWN,cytoplasm,Spermidine/spermine,0.6660,0.6620,0.3720,-0.2941,-25.48,0.7452
+RPL12,DOWN,cytoplasm,Ribosomal Subunit L12,0.6470,0.6900,0.4170,-0.2295,-20.51,0.7949
+RPS13,DOWN,cytoplasm,Ribosomal Subunit S13,0.5640,0.5730,0.3050,-0.2589,-22.81,0.7719
+RPL13A,DOWN,cytoplasm,Ribosomal Subunit L13a,0.5640,0.6230,0.3560,-0.2080,-18.78,0.8122
+RPLP1,DOWN,cytoplasm,Ribosomal Protein Lateral Stalk,0.7230,0.7300,0.4640,-0.2589,-22.81,0.7719
+RPS6,DOWN,cytoplasm,40S Ribosomal Sensor S6,0.8920,0.9330,0.6680,-0.2242,-20.08,0.7992
+RPS8,DOWN,cytoplasm,Ribosomal Subunit S8,0.5420,0.5890,0.3240,-0.2181,-19.60,0.8040
+RPS2,DOWN,cytoplasm,Ribosomal Subunit S2,0.4500,0.5150,0.2550,-0.1949,-17.71,0.8229
+RPL37A,DOWN,cytoplasm,Ribosomal Subunit L37a,0.5640,0.6240,0.3660,-0.1979,-17.95,0.8205
+RPL26,DOWN,cytoplasm,60S Ribosomal Subunit L26,0.6270,0.6820,0.4250,-0.2015,-18.25,0.8175
+RPL15,DOWN,cytoplasm,Ribosomal Subunit L15,0.5420,0.5490,0.2980,-0.2439,-21.64,0.7836
+EIF5B,DOWN,cytoplasm,Translation Factor 5B,0.5420,0.5600,0.3200,-0.2226,-19.96,0.8004
+RPLP2,DOWN,cytoplasm,Ribosomal Protein Lateral Stalk,0.4740,0.4930,0.2650,-0.2091,-18.87,0.8113
+RPL37,DOWN,cytoplasm,Ribosomal Subunit L37,0.4740,0.5090,0.2830,-0.1906,-17.35,0.8265
+RPS23,DOWN,cytoplasm,Ribosomal Subunit S23,0.4970,0.4900,0.2640,-0.2331,-20.79,0.7921
+RPL9,DOWN,cytoplasm,Ribosomal Subunit L9,0.4000,0.4230,0.1970,-0.2030,-18.37,0.8163
+RPL28,DOWN,cytoplasm,Ribosomal Subunit L28,0.5420,0.5330,0.3160,-0.2262,-20.24,0.7976
+RPS12,DOWN,cytoplasm,Ribosomal Subunit S12,0.4260,0.5390,0.3250,-0.1008,-9.59,0.9041
+RPL8,DOWN,cytoplasm,Ribosomal Subunit L8,0.4500,0.4530,0.2390,-0.2107,-19.00,0.8100
+RPL19,DOWN,cytoplasm,Ribosomal Subunit L19,0.5200,0.5510,0.3480,-0.1718,-15.79,0.8421
+RPL36A,DOWN,cytoplasm,Ribosomal Subunit L36a,0.3750,0.3820,0.1840,-0.1904,-17.34,0.8266
+RPL13,DOWN,cytoplasm,Ribosomal Subunit L13,0.3480,0.3580,0.1630,-0.1852,-16.91,0.8309
+RPS24,DOWN,cytoplasm,Ribosomal Subunit S24,0.5640,0.5160,0.3270,-0.2370,-21.10,0.7890
+RPS14,DOWN,cytoplasm,Ribosomal Subunit S14,0.3750,0.3840,0.1950,-0.1798,-16.46,0.8354
+RPL36,DOWN,cytoplasm,60S Ribosomal Subunit L36,0.3210,0.3600,0.1730,-0.1487,-13.82,0.8618
+RPL32,DOWN,cytoplasm,Ribosomal Subunit L32,0.3750,0.3780,0.1950,-0.1801,-16.48,0.8352
+MAP1LC3B,DOWN,cytoplasm,Microtubule Associated Protein 1,0.3750,0.3560,0.1740,-0.2012,-18.23,0.8177
+RPL35A,DOWN,cytoplasm,Ribosomal Subunit L35a,0.4970,0.4550,0.2760,-0.2213,-19.85,0.8015
+RPS27L,DOWN,cytoplasm,Ribosomal Subunit S27 Like,0.4260,0.4330,0.2540,-0.1711,-15.73,0.8427
+RPL11,DOWN,cytoplasm,Ribosomal Subunit L11,0.4260,0.4690,0.2940,-0.1314,-12.31,0.8769
+RPL7A,DOWN,cytoplasm,Ribosomal Subunit L7a,0.3480,0.3650,0.1900,-0.1579,-14.61,0.8539
+RPS25,DOWN,cytoplasm,Ribosomal Subunit S25,0.3480,0.3430,0.1690,-0.1792,-16.41,0.8359
+MYL12B,DOWN,cytoplasm,Myosin Light Chain 12B,0.3480,0.3430,0.1700,-0.1785,-16.35,0.8365
+CCNI,DOWN,cytoplasm,Cyclin I,0.4740,0.4430,0.2720,-0.2019,-18.28,0.8172
+RPL34,DOWN,cytoplasm,Ribosomal Subunit L34,0.3480,0.3300,0.1630,-0.1856,-16.94,0.8306
+RPS11,DOWN,cytoplasm,Ribosomal Subunit S11,0.3750,0.3690,0.2030,-0.1721,-15.81,0.8419
+NACA,DOWN,cytoplasm,Nascent Associated Complex Subunit,0.2930,0.3350,0.1770,-0.1164,-10.99,0.8901
+CSTB,DOWN,cytoplasm,Cystatin B,0.1730,0.1700,0.0460,-0.1279,-12.01,0.8799

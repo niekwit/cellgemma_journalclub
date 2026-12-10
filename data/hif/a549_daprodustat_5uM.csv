@@ -1,0 +1,91 @@
+gene,direction,compartment,description,untreated_log_expr,global_mean_log_expr,predicted_log_expr,delta_log_expr,pct_change,fold_change
+PLOD2,UP,cytoplasm,Collagen Cross-Linking Enzyme,0.4500,0.4690,0.7700,0.3203,37.75,1.3775
+GPI,UP,cytoplasm,Glucose-6-Phosphate Isomerase,0.5420,0.5310,0.8310,0.2890,33.51,1.3351
+PFKFB3,UP,nucleus,6-phosphofructo-2-kinase/fructose-2,0.2650,0.2880,0.5830,0.3185,37.51,1.3751
+PABPC1,UP,cytoplasm,mRNA Poly(A) Translation Hub,1.1010,1.1300,1.4240,0.3227,38.09,1.3809
+MYH9,UP,cytoplasm,Myosin-IIA Contractile Motor,0.4260,0.5670,0.8610,0.4356,54.59,1.5459
+PLEC,UP,cytoplasm,Plectin,0.3210,0.3980,0.6870,0.3656,44.14,1.4414
+AHNAK,UP,cytoplasm,AHNAK Nucleoprotein,0.4740,0.4680,0.7510,0.2774,31.97,1.3197
+MSN,UP,surface,Moesin,0.4000,0.4360,0.7070,0.3065,35.87,1.3587
+ACSL3,UP,nucleus,acyl-CoA Synthetase Long Chain,0.2930,0.3050,0.5750,0.2818,32.55,1.3255
+SPTAN1,UP,cytoplasm,"Spectrin Alpha, Non-erythrocytic 1",0.1410,0.1910,0.4600,0.3185,37.51,1.3751
+FLNA,UP,cytoplasm,Filamin A,0.3750,0.4240,0.6920,0.3171,37.31,1.3731
+NPM1,UP,nucleus,Nucleophosmin Growth Hub,0.4970,0.6190,0.8840,0.3868,47.23,1.4723
+SET,UP,nucleus,SET Nuclear Signaling Regulator,0.1080,0.1880,0.4440,0.3364,39.99,1.3999
+EEF2,UP,cytoplasm,Elongation Factor eEF2,0.6860,0.7960,1.0510,0.3657,44.15,1.4415
+EIF4G2,UP,cytoplasm,Translation Factor 4 Gamma 2,0.4740,0.5000,0.7540,0.2804,32.37,1.3237
+PPP1R15A,UP,cytoplasm,GADD34 Stress Phosphatase,0.2650,0.4090,0.6630,0.3982,48.91,1.4891
+NAP1L1,UP,nucleus,Histone Chaperone NAP1L1,0.7770,0.8240,1.0730,0.2961,34.46,1.3446
+HSP90AB1,UP,cytoplasm,HSP90-Beta Folding Chaperone,0.7770,0.9150,1.1610,0.3847,46.92,1.4692
+EEF1A1,UP,cytoplasm,Elongation Factor eEF1A1,0.2650,0.3550,0.6000,0.3352,39.82,1.3982
+NCL,UP,nucleus,Nucleolin Ribosome Hub,0.4970,0.6210,0.8660,0.3690,44.63,1.4463
+RPL3,UP,cytoplasm,Ribosomal Subunit L3,0.1410,0.2430,0.4810,0.3402,40.52,1.4052
+FBL,UP,nucleus,Fibrillarin rRNA,0.2930,0.3040,0.5310,0.2373,26.78,1.2678
+RPL4,UP,cytoplasm,Ribosomal Subunit L4,0.4970,0.5470,0.7730,0.2756,31.73,1.3173
+PGK1,UP,cytoplasm,Phosphoglycerate Kinase 1,0.6860,0.6920,0.9160,0.2306,25.94,1.2594
+HSPD1,UP,cytoplasm,HSP60 Mitochondrial Chaperone,0.4740,0.5170,0.7390,0.2650,30.34,1.3034
+TPM3,UP,cytoplasm,Tropomyosin 3,0.2350,0.3190,0.5400,0.3046,35.61,1.3561
+RPL23,UP,cytoplasm,60S Ribosomal Subunit L23,0.6060,0.6610,0.8820,0.2754,31.71,1.3171
+HNRNPA1,UP,nucleus,hnRNP-A1 Splicing Regulator,0.4260,0.5210,0.7320,0.3067,35.89,1.3589
+RPL11,UP,cytoplasm,Ribosomal Subunit L11,0.4260,0.4690,0.6730,0.2473,28.06,1.2806
+OGA,UP,cytoplasm,O-GlcNAcase,0.7770,0.8310,1.0320,0.2554,29.10,1.2910
+RPS17,UP,cytoplasm,40S Ribosomal Subunit S17,0.2650,0.3260,0.5270,0.2618,29.93,1.2993
+RPL13A,UP,cytoplasm,Ribosomal Subunit L13a,0.5640,0.6230,0.8230,0.2585,29.50,1.2950
+RPL26,UP,cytoplasm,60S Ribosomal Subunit L26,0.6270,0.6820,0.8800,0.2537,28.88,1.2888
+HSPA8,UP,cytoplasm,HSC70 Constitutive Chaperone,0.1410,0.2550,0.4500,0.3087,36.17,1.3617
+RPL14,UP,cytoplasm,Ribosomal Subunit L14,0.1080,0.1340,0.3240,0.2168,24.21,1.2421
+EIF4B,UP,cytoplasm,Translation Factor 4B,0.4000,0.4600,0.6480,0.2474,28.07,1.2807
+TPD52,UP,cytoplasm,Tumor Protein D52,0.2930,0.3010,0.4880,0.1944,21.46,1.2146
+RPS7,UP,cytoplasm,Ribosomal Subunit S7,0.0730,0.1200,0.3000,0.2273,25.52,1.2552
+RPL7,UP,cytoplasm,60S Ribosomal Subunit L7,0.3210,0.3730,0.5530,0.2318,26.09,1.2609
+RALB,UP,cytoplasm,RAS Like Signaling Regulator B,0.1080,0.1330,0.3120,0.2045,22.69,1.2269
+EHBP1L1,UP,surface,EH Domain Binding Protein 1 Like 1,0.1080,0.1350,0.3120,0.2044,22.68,1.2268
+RPS15A,UP,cytoplasm,Ribosomal Subunit S15a,0.1730,0.2050,0.3800,0.2064,22.92,1.2292
+TPM2,UP,cytoplasm,Tropomyosin 2,0.1410,0.1460,0.3180,0.1773,19.40,1.1940
+CFL1,UP,surface,Cofilin 1,0.2050,0.2180,0.3900,0.1848,20.30,1.2030
+BNIP3,UP,cytoplasm,BCL2 Interacting Protein 3,0.2050,0.2410,0.4120,0.2070,23.00,1.2300
+RICTOR,DOWN,cytoplasm,RPTOR Independent Companion of MTOR,0.9670,0.9500,0.5990,-0.3673,-30.74,0.6926
+FTH1,DOWN,cytoplasm,Ferritin Heavy-Chain Iron Cage,0.9950,1.0050,0.6590,-0.3356,-28.51,0.7149
+ETNK1,DOWN,cytoplasm,Ethanolamine Kinase 1,0.7940,0.7880,0.4590,-0.3346,-28.44,0.7156
+NFAT5,DOWN,nucleus,Nuclear Factor of Activated T Cells 5,0.8110,0.8110,0.5170,-0.2938,-25.46,0.7454
+TDRD7,DOWN,cytoplasm,Tudor Domain Containing 7,0.5640,0.5580,0.2800,-0.2837,-24.70,0.7530
+MT-ND1,DOWN,cytoplasm,Mitochondrial Complex I (ND1),0.7230,0.5550,0.2930,-0.4303,-34.97,0.6503
+VCL,DOWN,surface,Vinculin,0.7230,0.6730,0.4110,-0.3119,-26.79,0.7321
+NCOA7,DOWN,nucleus,Nuclear Receptor Coactivator 7,0.4740,0.4490,0.1910,-0.2826,-24.62,0.7538
+SP100,DOWN,nucleus,SP100 Nuclear Body Protein,0.5850,0.5580,0.3010,-0.2842,-24.74,0.7526
+EXT1,DOWN,cytoplasm,Exostosin Glycosyltransferase 1,0.6470,0.6420,0.3890,-0.2574,-22.69,0.7731
+RRBP1,DOWN,cytoplasm,Ribosome Binding Protein 1,0.5420,0.5200,0.2710,-0.2713,-23.76,0.7624
+AUTS2,DOWN,nucleus,Activator of Transcription and,0.6060,0.5950,0.3510,-0.2553,-22.53,0.7747
+TVP23C,DOWN,cytoplasm,Trans-golgi Network Vesicle Protein,0.4260,0.4170,0.1750,-0.2501,-22.13,0.7787
+GOLGB1,DOWN,cytoplasm,Golgin B1,0.7410,0.7530,0.5130,-0.2283,-20.41,0.7959
+IBTK,DOWN,nucleus,Inhibitor of Bruton Tyrosine Kinase,0.6270,0.6160,0.3830,-0.2438,-21.64,0.7836
+DHRSX,DOWN,cytoplasm,Dehydrogenase/reductase X-linked,0.3750,0.3490,0.1280,-0.2470,-21.89,0.7811
+SLCO1B3-SLCO1B7,DOWN,surface,SLCO1B3-SLCO1B7 Readthrough,0.3480,0.3290,0.1100,-0.2388,-21.24,0.7876
+NBEAL1,DOWN,nucleus,Neurobeachin Like 1,0.6270,0.5980,0.3800,-0.2464,-21.84,0.7816
+LPGAT1,DOWN,cytoplasm,Lysophosphatidylglycerol,0.4740,0.4590,0.2470,-0.2270,-20.31,0.7969
+MT-CO3,DOWN,cytoplasm,Cytochrome c Oxidase III (CO3),0.7940,0.5910,0.3790,-0.4145,-33.93,0.6607
+RGS17,DOWN,cytoplasm,Regulator of G Protein Signaling 17,0.3210,0.3090,0.0990,-0.2227,-19.96,0.8004
+RNF213,DOWN,cytoplasm,Ring Finger Protein 213,0.4970,0.4710,0.2640,-0.2328,-20.77,0.7923
+HLA-B,DOWN,surface,Major Histocompatibility Complex,0.3210,0.3050,0.1060,-0.2153,-19.37,0.8063
+BMPR2,DOWN,nucleus,Bone Morphogenetic Protein Receptor,0.4000,0.3740,0.1800,-0.2205,-19.79,0.8021
+GOSR1,DOWN,surface,Golgi SNAP Receptor Complex Member 1,0.6060,0.5800,0.3880,-0.2181,-19.60,0.8040
+MLLT3,DOWN,nucleus,MLLT3 Super Elongation Complex Subunit,0.4260,0.4130,0.2260,-0.1994,-18.08,0.8192
+ATG7,DOWN,cytoplasm,Autophagy Recycling Enzyme,0.4000,0.3670,0.1810,-0.2197,-19.72,0.8028
+XIAP,DOWN,cytoplasm,X-linked Inhibitor of Apoptosis,0.4000,0.3880,0.2020,-0.1981,-17.97,0.8203
+OSMR,DOWN,nucleus,Oncostatin M Receptor,0.4500,0.4130,0.2290,-0.2214,-19.86,0.8014
+DNAAF9,DOWN,cytoplasm,Dynein Axonemal Assembly Factor 9,0.2650,0.2530,0.0700,-0.1951,-17.72,0.8228
+TAS2R14,DOWN,surface,Taste 2 Receptor Member 14,0.5200,0.4730,0.2910,-0.2294,-20.50,0.7950
+NLK,DOWN,nucleus,Nemo Like Kinase,0.2930,0.2690,0.0880,-0.2049,-18.53,0.8147
+NT5C2,DOWN,cytoplasm,"5'-nucleotidase, Cytosolic II",0.4970,0.4670,0.2910,-0.2065,-18.66,0.8134
+SHANK2,DOWN,nucleus,SH3 and Multiple Ankyrin Repeat,0.4000,0.3750,0.2040,-0.1960,-17.80,0.8220
+CCDC91,DOWN,cytoplasm,Coiled-coil Domain Containing 91,0.2650,0.2400,0.0700,-0.1948,-17.70,0.8230
+RAI14,DOWN,nucleus,Retinoic Acid Induced 14,0.4000,0.3710,0.2050,-0.1952,-17.73,0.8227
+VRK2,DOWN,cytoplasm,VRK Serine/threonine Kinase 2,0.3480,0.3410,0.1800,-0.1679,-15.46,0.8454
+PAPPA,DOWN,cytoplasm,Pappalysin 1,0.2350,0.2130,0.0710,-0.1646,-15.18,0.8482
+ZFHX3,DOWN,nucleus,Zinc Finger Homeobox 3,0.2050,0.1870,0.0530,-0.1520,-14.10,0.8590
+BMERB1,DOWN,cytoplasm,bMERB Domain Containing 1,0.1410,0.1350,0.0160,-0.1249,-11.74,0.8826
+RIN2,DOWN,cytoplasm,Ras and Rab Interactor 2,0.1730,0.1480,0.0330,-0.1407,-13.13,0.8687
+GSDME,DOWN,cytoplasm,Gasdermin E,0.1410,0.1410,0.0310,-0.1102,-10.43,0.8957
+PTGS2,DOWN,cytoplasm,Prostaglandin-endoperoxide Synthase 2,0.1410,0.1170,0.0080,-0.1327,-12.43,0.8757
+RAB31,DOWN,cytoplasm,"RAB31, Member RAS Oncogene Family",0.1410,0.1280,0.0200,-0.1215,-11.44,0.8856
+STAT2,DOWN,cytoplasm,Signal Transducer and Activator of,0.0730,0.0650,0.0010,-0.0722,-6.97,0.9303
