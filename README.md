@@ -46,6 +46,30 @@ counts ZNF genes among CellGemma's predictions.
 Outputs in `results/znf_hush/`: `znf_summary.pdf`, `znf_enrichment_hush.pdf`, `znf_heatmap_hush.pdf`
 and TSV tables.
 
+### How specific are the predictions? `scripts/specificity_perturbseq.R`
+
+Tests whether a prediction matches its own KO better than it matches the other ~11,000
+perturbations in the screen (a Connectivity Map style query), whether it beats the observed
+mean-response baseline, and how similar the predictions are to each other.
+
+Score: mean percentile rank of the predicted UP genes minus that of the predicted DOWN genes,
+within one perturbation's profile. Rank-based, so perturbations with globally large effects are
+not favoured.
+
+```bash
+/usr/bin/Rscript scripts/specificity_perturbseq.R $H   # --pred-dirs=data/hif,data/hush
+```
+
+Outputs in `results/specificity/`:
+
+- `specificity.pdf`: percentile of the matched KO per prediction, and every prediction scored
+  against every observed KO
+- `specificity_distributions.pdf`: score of each prediction across all perturbations with a real
+  effect, with the matched KO and the baseline marked
+- `baseline.pdf`: CellGemma vs the mean-response baseline at each KO's own profile
+- `redundancy.pdf`: pairwise similarity of the predictions vs of the observed profiles
+- `specificity_summary.tsv`, `best_matches.tsv`, `cross_scores.tsv`, `redundancy_pairs.tsv`
+
 ### PHD inhibitors vs EGLN KO: `scripts/drug_vs_ko.R`
 
 Roxadustat, daprodustat and DMOG all inhibit the EGLN/PHD prolyl hydroxylases, so their simulated
