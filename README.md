@@ -2,19 +2,46 @@
 
 ## Comparing K562 KO predictions with Perturb-seq
 
-`scripts/compare_perturbseq.R` compares every `data/hif/k562_crispr_<GENE>.csv` prediction with the
-matching knockdown in the Replogle et al. 2022 K562 genome-wide CRISPRi Perturb-seq data. It
-uses the predicted UP and DOWN genes as gene sets and tests them against the full observed
-profile with fgsea. When a gene has several guides, it uses the one with the strongest knockdown.
+The scripts compare CellGemma predictions for K562 CRISPR KOs (`data/<set>/k562_crispr_<GENE>.csv`)
+with the matching knockdown in the Replogle et al. 2022 K562 genome-wide CRISPRi Perturb-seq data.
+Shared code for reading the Perturb-seq data is in `scripts/perturbseq_utils.R`. It maps gene
+symbols via Ensembl IDs, since Perturb-seq uses 2022 symbols. For a KO with several guides, it
+uses the one with the strongest knockdown. KO names that are not HGNC symbols are mapped in
+`ko_aliases` (e.g. MPP8 -> MPHOSPH8).
+
+Download the Perturb-seq pseudobulk and keep it outside Dropbox:
+`K562_gwps_normalized_bulk_01.h5ad` (375 MB), https://ndownloader.figshare.com/files/35773217
+
+### Predicted vs observed: `scripts/compare_perturbseq.R`
+
+Uses each KO's predicted UP and DOWN genes as gene sets and tests them against the full observed
+profile with fgsea. The KO'd gene itself is excluded.
 
 ```bash
-# K562_gwps_normalized_bulk_01.h5ad (375 MB): https://ndownloader.figshare.com/files/35773217
-/usr/bin/Rscript scripts/compare_perturbseq.R /path/to/K562_gwps_normalized_bulk_01.h5ad
+H=/path/to/K562_gwps_normalized_bulk_01.h5ad
+# HIF pathway KOs, KEGG hsa04066 genes labelled (default)
+/usr/bin/Rscript scripts/compare_perturbseq.R $H
+# HUSH KOs, ZNF genes labelled
+/usr/bin/Rscript scripts/compare_perturbseq.R $H --pred-dir=data/hush \
+  '--highlight-regex=^(ZNF|ZFP|ZSCAN|ZKSCAN|ZIK|ZIM)[0-9]+[A-Z]?$' --highlight-name=ZNF
 ```
 
-Outputs in `results/perturbseq_comparison/`:
+Outputs in `results/perturbseq_comparison/<set>/`:
 
 - `<GENE>_comparison.pdf`: enrichment curves for the predicted UP and DOWN sets, and predicted vs
-  observed change (KEGG hsa04066 genes labelled)
+  observed change (highlighted genes labelled)
 - `summary_nes.pdf`: NES per KO next to the strength of the Perturb-seq effect (energy test)
-- `fgsea_summary.tsv`, `predicted_vs_observed.tsv`: underlying numbers (BH-adjusted across all KOs)
+- `fgsea_summary.tsv`, `predicted_vs_observed.tsv`: underlying numbers (BH-adjusted across KOs)
+
+### ZNF genes after HUSH KO: `scripts/znf_perturbseq.R`
+
+Tests whether ZNF genes go up in the observed Perturb-seq profile of each HUSH KO, with the HIF
+pathway KOs as controls. It also ranks the mean ZNF z-score against all ~11,000 perturbations, and
+counts ZNF genes among CellGemma's predictions.
+
+```bash
+/usr/bin/Rscript scripts/znf_perturbseq.R $H   # --pred-dir=data/hush --control-dir=data/hif
+```
+
+Outputs in `results/znf_hush/`: `znf_summary.pdf`, `znf_enrichment_hush.pdf`, `znf_heatmap_hush.pdf`
+and TSV tables.

@@ -1,0 +1,91 @@
+gene,direction,compartment,description,untreated_log_expr,global_mean_log_expr,predicted_log_expr,delta_log_expr,pct_change,fold_change
+CLCA1,UP,surface,Chloride Channel Accessory 1,0.6070,0.7310,1.3890,0.7821,118.61,2.1861
+CHI3L2,UP,cytoplasm,Chitinase 3 Like 2,0.4430,0.4840,1.1410,0.6979,100.95,2.0095
+GYPB,UP,surface,Glycophorin B Red-Cell Coat,0.9820,1.1160,1.7460,0.7637,114.62,2.1462
+BTG1,UP,nucleus,BTG1 Anti-Proliferation Brake,0.8720,1.1650,1.7840,0.9119,148.90,2.4890
+FAM83A,UP,nucleus,Scaffolding CK1 Anchoring Protein A,0.7480,0.8730,1.4900,0.7411,109.82,2.0982
+PIM1,UP,cytoplasm,Pim-1 Signaling Regulator,0.6070,0.6640,1.2760,0.6692,95.27,1.9527
+PSAP,UP,cytoplasm,Prosaposin Lysosomal Factor,0.2460,0.4220,1.0320,0.7859,119.44,2.1944
+TNRC6B,UP,cytoplasm,Trinucleotide Repeat Containing,0.2460,0.3650,0.9570,0.7109,103.58,2.0358
+RALYL,UP,nucleus,RALY RNA Binding Protein Like,0.0000,0.0000,0.5870,0.5866,79.79,1.7979
+SLC3A2,UP,surface,CD98 Amino-Acid Transporter,0.8720,1.0380,1.6220,0.7495,111.59,2.1159
+PDCD4,UP,nucleus,Programmed Cell Death 4,0.2460,0.3180,0.8820,0.6368,89.04,1.8904
+GRN,UP,cytoplasm,Granulin Precursor,0.6070,0.7120,1.2760,0.6690,95.23,1.9523
+ALAS2,UP,cytoplasm,Heme Synthesis Enzyme ALAS2,0.0000,0.1610,0.7220,0.7219,105.83,2.0583
+TFPI,UP,cytoplasm,Tissue Factor Pathway Inhibitor,0.4430,0.5180,1.0590,0.6158,85.11,1.8511
+TXNIP,UP,cytoplasm,Glucose Uptake Brake TXNIP,0.4430,0.7450,1.2700,0.8274,128.74,2.2874
+BTG2,UP,nucleus,BTG2 p53-Linked Growth Brake,0.2460,0.4480,0.9710,0.7249,106.45,2.0645
+SMIM14,UP,cytoplasm,Small Integral Membrane Protein 14,0.0000,0.0750,0.5960,0.5959,81.47,1.8147
+CTSL,UP,cytoplasm,Cathepsin L,0.4430,0.5860,1.0960,0.6529,92.11,1.9211
+POLD4,UP,cytoplasm,"DNA Polymerase Delta 4, Accessory",0.0000,0.1040,0.6110,0.6110,84.23,1.8423
+TRAPPC6A,UP,cytoplasm,Trafficking Protein Particle,0.6070,0.7260,1.2040,0.5972,81.70,1.8170
+ACSM3,UP,cytoplasm,acyl-CoA Synthetase Medium Chain,0.9820,1.1150,1.5740,0.5912,80.62,1.8062
+SH3BGRL3,UP,nucleus,SH3 Domain Binding Glutamate Rich,0.7480,0.9820,1.4360,0.6878,98.93,1.9893
+S100A13,UP,cytoplasm,S100 Calcium Binding Protein A13,0.2460,0.3970,0.8500,0.6043,83.00,1.8300
+RAC2,UP,surface,Rac Family Small GTPase 2,0.8720,0.9370,1.3870,0.5152,67.40,1.6740
+COMMD6,UP,cytoplasm,COMM Domain Containing 6,0.2460,0.2680,0.7170,0.4718,60.29,1.6029
+ACP5,UP,cytoplasm,"Acid Phosphatase 5, Tartrate Resistant",0.0000,0.0800,0.5240,0.5245,68.96,1.6896
+TMEM158,UP,surface,Transmembrane TMEM158,0.2460,0.3070,0.7470,0.5011,65.05,1.6505
+ASRGL1,UP,cytoplasm,Asparaginase and Isoaspartyl,0.4430,0.5040,0.9370,0.4943,63.94,1.6394
+TMBIM6,UP,surface,Transmembrane BAX Inhibitor Motif,1.1720,1.2650,1.6970,0.5252,69.08,1.6908
+BEX2,UP,cytoplasm,Brain Expressed X-linked 2,0.2460,0.3230,0.7530,0.5077,66.15,1.6615
+BNIP3L,UP,cytoplasm,BCL2 Interacting Protein 3 Like,0.8720,0.9720,1.3850,0.5128,67.00,1.6700
+UBE2H,UP,cytoplasm,Ubiquitin Conjugating Enzyme E2 H,0.2460,0.3860,0.7980,0.5521,73.69,1.7369
+PTTG1IP,UP,nucleus,PTTG1 Interacting Protein,0.7480,0.8730,1.2830,0.5345,70.66,1.7066
+RABAC1,UP,cytoplasm,Rab Acceptor 1,0.0000,0.0770,0.4840,0.4842,62.29,1.6229
+SAT1,UP,cytoplasm,Spermidine/spermine,0.2460,0.3900,0.7930,0.5469,72.79,1.7279
+RESF1,UP,nucleus,Retroelement Silencing Factor 1,0.7480,0.8190,1.2200,0.4717,60.27,1.6027
+DNAJB2,UP,cytoplasm,DnaJ Heat Shock Protein Family,0.0000,0.0180,0.4050,0.4045,49.86,1.4986
+AVP,UP,cytoplasm,Arginine Vasopressin,0.0000,0.0240,0.4070,0.4065,50.16,1.5016
+ZNF430,UP,nucleus,Zinc-Finger ZNF430,0.2460,0.2750,0.6560,0.4100,50.68,1.5068
+ANXA1,UP,surface,Annexin A1 Membrane Signal,0.0000,0.0360,0.4160,0.4157,51.54,1.5154
+FAXDC2,UP,cytoplasm,Fatty Acid Hydroxylase Domain,0.0000,0.0410,0.4210,0.4206,52.29,1.5229
+CHST3,UP,cytoplasm,Carbohydrate Sulfotransferase 3,0.0000,0.0080,0.3840,0.3838,46.79,1.4679
+KLHL24,UP,cytoplasm,Kelch Like Family Member 24,0.0000,0.0620,0.4370,0.4367,54.76,1.5476
+SLC7A8,UP,surface,LAT2 Surface Transporter,0.0000,0.1170,0.4910,0.4913,63.44,1.6344
+TMEM59,UP,surface,Transmembrane TMEM59,1.1720,1.3090,1.6620,0.4899,63.22,1.6322
+PSMG1,DOWN,cytoplasm,Proteasome Assembly Chaperone 1,1.9640,1.8890,1.0790,-0.8850,-58.73,0.4127
+MARCKSL1,DOWN,surface,MARCKS Like 1,2.2940,2.1820,1.3750,-0.9184,-60.08,0.3992
+H1-4,DOWN,nucleus,Replication Histone H1.4,1.8390,1.7260,0.9460,-0.8934,-59.07,0.4093
+CKB,DOWN,cytoplasm,Creatine Kinase B,2.0390,1.8950,1.1180,-0.9213,-60.20,0.3980
+PRMT1,DOWN,nucleus,Protein Arginine Methyltransferase 1,1.9640,1.8200,1.0560,-0.9080,-59.67,0.4033
+SRM,DOWN,cytoplasm,Spermidine Synthase (MYC Target),1.9640,1.8090,1.0570,-0.9068,-59.62,0.4038
+ODC1,DOWN,cytoplasm,Ornithine Decarboxylase (MYC),2.1740,2.0120,1.2780,-0.8967,-59.21,0.4079
+NOLC1,DOWN,nucleus,Nucleolar Scaffold NOLC1,1.7940,1.6320,0.9190,-0.8745,-58.29,0.4171
+NCL,DOWN,nucleus,Nucleolin Ribosome Hub,3.3910,3.1890,2.4780,-0.9126,-59.85,0.4015
+SERBP1,DOWN,cytoplasm,SERPINE1 mRNA Binding Protein 1,2.7400,2.5890,1.8920,-0.8478,-57.16,0.4284
+HSPA8,DOWN,cytoplasm,HSC70 Constitutive Chaperone,2.9050,2.6780,1.9910,-0.9138,-59.90,0.4010
+C1QBP,DOWN,cytoplasm,Mitochondrial Protein Factory,2.4730,2.2830,1.6000,-0.8730,-58.23,0.4177
+HSPE1,DOWN,cytoplasm,HSP10 Mitochondrial Co-Chaperone,3.0340,2.7970,2.1390,-0.8947,-59.13,0.4087
+CCT6A,DOWN,cytoplasm,Chaperonin Containing TCP1 Subunit 6A,2.3480,2.2260,1.5850,-0.7633,-53.39,0.4661
+POLR3K,DOWN,nucleus,RNA Polymerase III Subunit K,1.2550,1.1190,0.4820,-0.7726,-53.82,0.4618
+HSPD1,DOWN,cytoplasm,HSP60 Mitochondrial Chaperone,3.4090,3.1890,2.5520,-0.8567,-57.54,0.4246
+CCT5,DOWN,cytoplasm,Chaperonin Containing TCP1 Subunit 5,2.6050,2.5250,1.9050,-0.6997,-50.33,0.4967
+PTMA,DOWN,nucleus,Prothymosin-Alpha Chromatin,3.8720,3.6130,3.0020,-0.8700,-58.10,0.4190
+HSP90AA1,DOWN,cytoplasm,HSP90-Alpha Chaperone,3.4540,3.3180,2.7150,-0.7392,-52.25,0.4775
+RPS26,DOWN,cytoplasm,Ribosomal Subunit S26,2.5410,2.4270,1.8320,-0.7096,-50.82,0.4918
+SET,DOWN,nucleus,SET Nuclear Signaling Regulator,3.3230,3.2330,2.6450,-0.6779,-49.23,0.5077
+NME1,DOWN,cytoplasm,Nucleoside Kinase A (NME1),2.4490,2.2770,1.6960,-0.7530,-52.90,0.4710
+MRPL3,DOWN,cytoplasm,Mitochondrial Ribosome L3,1.2550,1.1460,0.5710,-0.6830,-49.49,0.5051
+PPA1,DOWN,cytoplasm,Pyrophosphatase Energy Driver,2.3750,2.2260,1.6530,-0.7214,-51.39,0.4861
+HNRNPA2B1,DOWN,nucleus,hnRNP RNA Splicing Factor A2/B1,3.1830,3.0540,2.4880,-0.6948,-50.08,0.4992
+TCP1,DOWN,nucleus,T-complex 1,2.2060,2.0830,1.5250,-0.6803,-49.35,0.5065
+ENO1,DOWN,cytoplasm,Enolase 1,2.8580,2.7080,2.1570,-0.7016,-50.42,0.4958
+MIF,DOWN,surface,MIF Secreted Cytokine Signal,2.8090,2.6320,2.0970,-0.7117,-50.92,0.4908
+ATP5MC3,DOWN,cytoplasm,Mitochondrial ATP Synthase C Locus 3,2.8580,2.7110,2.1890,-0.6688,-48.77,0.5123
+GAPDH,DOWN,cytoplasm,GAPDH Glycolytic Dehydrogenase,3.4270,3.2750,2.7710,-0.6564,-48.13,0.5187
+PA2G4,DOWN,cytoplasm,Proliferation-associated 2G4,2.6250,2.4930,1.9920,-0.6328,-46.89,0.5311
+ABCE1,DOWN,cytoplasm,ABCE1 Transporter,1.7460,1.6740,1.1800,-0.5661,-43.23,0.5677
+YBX1,DOWN,cytoplasm,Y-box Binding Protein 1,3.9980,3.9050,3.4140,-0.5832,-44.19,0.5581
+RANBP1,DOWN,nucleus,Ran-GTP Nuclear Transport,3.6950,3.5340,3.0490,-0.6468,-47.63,0.5237
+RAN,DOWN,nucleus,"RAN, Member RAS Oncogene Family",3.1590,3.0170,2.5320,-0.6277,-46.62,0.5338
+H2AZ1,DOWN,nucleus,Variant Histone H2A.Z,3.2920,3.1010,2.6250,-0.6673,-48.69,0.5131
+CCT2,DOWN,cytoplasm,Chaperonin Containing TCP1 Subunit 2,2.1090,2.0730,1.6040,-0.5052,-39.66,0.6034
+NPM1,DOWN,nucleus,Nucleophosmin Growth Hub,3.8550,3.6690,3.2000,-0.6545,-48.03,0.5197
+LDHB,DOWN,cytoplasm,Lactate Dehydrogenase B,2.5190,2.3740,1.9080,-0.6110,-45.72,0.5428
+TIMM13,DOWN,cytoplasm,Translocase of Inner Mitochondrial,2.0390,1.9010,1.4420,-0.5969,-44.95,0.5505
+PPP1R14B,DOWN,cytoplasm,Protein Phosphatase 1 Regulatory,2.0020,1.8730,1.4200,-0.5825,-44.15,0.5585
+TPI1,DOWN,nucleus,Triosephosphate Isomerase 1,2.2360,2.1310,1.6780,-0.5580,-42.76,0.5724
+PSMB5,DOWN,nucleus,20S Proteasome Beta 5,2.3210,2.2230,1.7720,-0.5488,-42.24,0.5776
+PEBP1,DOWN,cytoplasm,Phosphatidylethanolamine Binding,2.3750,2.2510,1.8040,-0.5701,-43.45,0.5655
+MRPS15,DOWN,cytoplasm,Mitochondrial Ribosome S15,1.8390,1.7350,1.2970,-0.5419,-41.84,0.5816

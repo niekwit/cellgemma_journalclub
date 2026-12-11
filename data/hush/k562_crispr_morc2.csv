@@ -1,0 +1,91 @@
+gene,direction,compartment,description,untreated_log_expr,global_mean_log_expr,predicted_log_expr,delta_log_expr,pct_change,fold_change
+DDIT3,UP,nucleus,CHOP ER-Stress Factor (DDIT3),0.4430,0.6500,1.3020,0.8589,136.06,2.3606
+SLC3A2,UP,surface,CD98 Amino-Acid Transporter,0.8720,1.0380,1.6880,0.8156,126.05,2.2605
+PIM1,UP,cytoplasm,Pim-1 Signaling Regulator,0.6070,0.6640,1.3060,0.6983,101.03,2.0103
+SAT1,UP,cytoplasm,Spermidine/spermine,0.2460,0.3900,1.0190,0.7736,116.76,2.1676
+UPP1,UP,nucleus,Uridine Phosphorylase 1,0.0000,0.0220,0.6500,0.6497,91.50,1.9150
+S100A11,UP,cytoplasm,S100A11 Calcium Membrane Linker,1.0820,1.2350,1.8520,0.7708,116.15,2.1615
+TMBIM6,UP,surface,Transmembrane BAX Inhibitor Motif,1.1720,1.2650,1.8630,0.6908,99.53,1.9953
+TIMP1,UP,cytoplasm,TIMP Metallopeptidase Inhibitor 1,0.9820,1.1090,1.6820,0.6994,101.25,2.0125
+RTN4,UP,cytoplasm,Reticulon 4,1.6440,1.6490,2.2190,0.5744,77.61,1.7761
+AAK1,UP,surface,AP2 Associated Kinase 1,0.4430,0.5320,1.1000,0.6576,93.02,1.9302
+JUN,UP,nucleus,"Jun Signaling Regulator, AP-1",0.0000,0.1330,0.6960,0.6964,100.65,2.0065
+KLF6,UP,nucleus,KLF Transcription Factor 6,0.0000,0.0670,0.6290,0.6288,87.54,1.8754
+SH3BGRL3,UP,nucleus,SH3 Domain Binding Glutamate Rich,0.7480,0.9820,1.5290,0.7809,118.34,2.1834
+UFD1,UP,cytoplasm,Ubiquitin Recognition Factor in ER,1.8390,1.8740,2.4180,0.5791,78.44,1.7844
+CREM,UP,nucleus,cAMP Responsive Element Modulator,0.2460,0.3280,0.8630,0.6177,85.47,1.8547
+PNPLA8,UP,cytoplasm,Patatin Like Domain 8,0.0000,0.0840,0.6140,0.6137,84.73,1.8473
+ATP6V1D,UP,surface,ATPase H+ Transporting V1 Subunit D,0.2460,0.2960,0.8230,0.5776,78.18,1.7818
+IL6R,UP,surface,Interleukin 6 Receptor,0.0000,0.0060,0.5030,0.5031,65.38,1.6538
+IFI16,UP,nucleus,Interferon Gamma Inducible Protein 16,0.0000,0.0080,0.4960,0.4964,64.28,1.6428
+SERTAD1,UP,cytoplasm,SERTA Domain Containing 1,0.0000,0.0380,0.5200,0.5196,68.14,1.6814
+MAP1LC3B,UP,cytoplasm,Microtubule Associated Protein 1,1.2550,1.3570,1.8380,0.5835,79.23,1.7923
+NPR3,UP,cytoplasm,Natriuretic Peptide Receptor 3,0.0000,0.0110,0.4900,0.4897,63.18,1.6318
+TFPI,UP,cytoplasm,Tissue Factor Pathway Inhibitor,0.4430,0.5180,0.9650,0.5228,68.67,1.6867
+CD63,UP,surface,CD63 Tetraspanin Membrane Coat,1.8390,1.9980,2.4340,0.5946,81.23,1.8123
+SAT2,UP,cytoplasm,Spermidine/spermine,0.0000,0.0530,0.4850,0.4849,62.40,1.6240
+SAP18,UP,nucleus,Sin3A Associated Protein 18,1.2550,1.3160,1.7480,0.4932,63.75,1.6375
+CEBPB,UP,nucleus,CCAAT Enhancer Binding Protein Beta,0.9820,1.0810,1.5110,0.5291,69.74,1.6974
+EIF1,UP,cytoplasm,Translation Factor 1,2.3480,2.4440,2.8680,0.5195,68.12,1.6812
+TAF1D,UP,nucleus,TATA-box Binding Protein Associated,1.5890,1.6060,2.0240,0.4350,54.50,1.5450
+LGALS1,UP,surface,Galectin-1 Surface Lectin,0.8720,1.0610,1.4770,0.6052,83.16,1.8316
+FAM107B,UP,nucleus,Family with Sequence Similarity 107,0.0000,0.0150,0.4300,0.4297,53.68,1.5368
+GPAT3,UP,cytoplasm,Glycerol-3-phosphate Acyltransferase 3,0.0000,0.0180,0.4310,0.4312,53.91,1.5391
+RAB7B,UP,cytoplasm,"RAB7B, Member RAS Oncogene Family",0.0000,0.0040,0.4170,0.4168,51.71,1.5171
+CHD2,UP,nucleus,Chromodomain Helicase DNA Binding,0.6070,0.7030,1.1060,0.4985,64.63,1.6463
+ZKSCAN1,UP,nucleus,Zinc Finger with KRAB and SCAN,0.6070,0.6840,1.0830,0.4756,60.90,1.6090
+SLC20A1,UP,surface,SLC20A1 Transporter,0.9820,1.0270,1.4160,0.4335,54.26,1.5426
+SOCS2,UP,cytoplasm,Suppressor of Cytokine Signaling 2,0.9820,1.1130,1.4920,0.5094,66.43,1.6643
+DUSP5,UP,nucleus,Nuclear ERK Phosphatase,0.0000,0.0250,0.4040,0.4035,49.71,1.4971
+ARL8B,UP,cytoplasm,ARF Like GTPase 8B,0.7480,0.8310,1.2090,0.4606,58.50,1.5850
+PHLDA1,UP,nucleus,Pleckstrin Homology Like Domain,0.0000,0.0260,0.3990,0.3986,48.97,1.4897
+VIM,UP,cytoplasm,Vimentin Structural Filament,2.3480,2.4050,2.7700,0.4216,52.44,1.5244
+TAX1BP1,UP,cytoplasm,Tax1 Binding Protein 1,0.8720,0.9990,1.3610,0.4886,63.00,1.6300
+ANXA5,UP,nucleus,Annexin A5,1.4020,1.4880,1.8380,0.4357,54.60,1.5460
+EMP3,UP,surface,Epithelial Membrane Protein 3,1.4020,1.4670,1.8130,0.4112,50.86,1.5086
+CAP1,UP,cytoplasm,Cyclase Associated Actin,1.4680,1.5660,1.9090,0.4404,55.33,1.5533
+MARCKSL1,DOWN,surface,MARCKS Like 1,2.2940,2.1820,1.3630,-0.9304,-60.56,0.3944
+CKB,DOWN,cytoplasm,Creatine Kinase B,2.0390,1.8950,1.0950,-0.9435,-61.07,0.3893
+HSPE1,DOWN,cytoplasm,HSP10 Mitochondrial Co-Chaperone,3.0340,2.7970,2.0260,-1.0078,-63.50,0.3650
+ATP5F1D,DOWN,cytoplasm,Mitochondrial ATP Synthase F1 Delta,2.0750,1.9010,1.1340,-0.9407,-60.96,0.3904
+PTMA,DOWN,nucleus,Prothymosin-Alpha Chromatin,3.8720,3.6130,2.8690,-1.0039,-63.36,0.3664
+SRM,DOWN,cytoplasm,Spermidine Synthase (MYC Target),1.9640,1.8090,1.0680,-0.8957,-59.17,0.4083
+GP1BB,DOWN,surface,Glycoprotein Ib-Beta Receptor,3.0340,2.8630,2.1220,-0.9117,-59.82,0.4018
+APRT,DOWN,cytoplasm,Adenine Phosphoribosyltransferase,1.8390,1.7120,0.9850,-0.8543,-57.44,0.4256
+HSPD1,DOWN,cytoplasm,HSP60 Mitochondrial Chaperone,3.4090,3.1890,2.4970,-0.9124,-59.84,0.4016
+MIF,DOWN,surface,MIF Secreted Cytokine Signal,2.8090,2.6320,1.9440,-0.8647,-57.88,0.4212
+PRKDC,DOWN,nucleus,"Protein Kinase, DNA-activated",2.0390,1.9070,1.2220,-0.8171,-55.83,0.4417
+PPA1,DOWN,cytoplasm,Pyrophosphatase Energy Driver,2.3750,2.2260,1.5520,-0.8226,-56.07,0.4393
+H2AZ1,DOWN,nucleus,Variant Histone H2A.Z,3.2920,3.1010,2.4520,-0.8403,-56.84,0.4316
+PRKAR2B,DOWN,cytoplasm,Protein Kinase cAMP-dependent Type,1.8390,1.6740,1.0250,-0.8139,-55.69,0.4431
+MT-ND1,DOWN,cytoplasm,Mitochondrial Complex I (ND1),4.2210,4.1800,3.5360,-0.6847,-49.58,0.5042
+C1QBP,DOWN,cytoplasm,Mitochondrial Protein Factory,2.4730,2.2830,1.6420,-0.8314,-56.46,0.4354
+MRPL40,DOWN,cytoplasm,Mitochondrial Ribosome L40,1.6440,1.6290,0.9900,-0.6545,-48.03,0.5197
+NAP1L1,DOWN,nucleus,Histone Chaperone NAP1L1,2.4960,2.4600,1.8300,-0.6665,-48.65,0.5135
+ANP32B,DOWN,nucleus,Histone Chaperone ANP32B,2.6650,2.5040,1.8840,-0.7813,-54.22,0.4578
+AURKAIP1,DOWN,cytoplasm,Aurora Kinase A Interacting Protein 1,1.6440,1.5460,0.9380,-0.7059,-50.63,0.4937
+SERBP1,DOWN,cytoplasm,SERPINE1 mRNA Binding Protein 1,2.7400,2.5890,1.9880,-0.7513,-52.82,0.4718
+TOMM5,DOWN,cytoplasm,Translocase of Outer Mitochondrial,1.8820,1.7390,1.1410,-0.7416,-52.36,0.4764
+PHPT1,DOWN,cytoplasm,Phosphohistidine Phosphatase 1,1.3310,1.3390,0.7700,-0.5608,-42.92,0.5708
+NASP,DOWN,nucleus,Nuclear Autoantigenic Sperm Protein,1.8820,1.7880,1.2200,-0.6622,-48.43,0.5157
+NCL,DOWN,nucleus,Nucleolin Ribosome Hub,3.3910,3.1890,2.6280,-0.7626,-53.35,0.4665
+MDN1,DOWN,cytoplasm,Midasin AAA ATPase 1,1.4680,1.3130,0.7530,-0.7157,-51.12,0.4888
+TFRC,DOWN,surface,CD71 Transferrin Iron Receptor,1.5890,1.4210,0.8760,-0.7126,-50.96,0.4904
+PRMT1,DOWN,nucleus,Protein Arginine Methyltransferase 1,1.9640,1.8200,1.2760,-0.6878,-49.73,0.5027
+MYL4,DOWN,surface,Myosin Light Chain 4,1.4020,1.3710,0.8490,-0.5526,-42.45,0.5755
+KCNH2,DOWN,surface,Potassium Voltage-gated Channel,1.0820,0.9540,0.4360,-0.6451,-47.54,0.5246
+RANBP1,DOWN,nucleus,Ran-GTP Nuclear Transport,3.6950,3.5340,3.0180,-0.6777,-49.22,0.5078
+NME1,DOWN,cytoplasm,Nucleoside Kinase A (NME1),2.4490,2.2770,1.7790,-0.6705,-48.85,0.5115
+UBAC1,DOWN,cytoplasm,UBA Domain Containing 1,1.8820,1.8530,1.3620,-0.5202,-40.56,0.5944
+NME2,DOWN,cytoplasm,NME/NM23 Nucleoside Diphosphate,3.0200,2.8900,2.4030,-0.6170,-46.04,0.5396
+CDK6,DOWN,nucleus,Cyclin Dependent Kinase 6,0.9820,0.9500,0.4650,-0.5170,-40.37,0.5963
+MYH10,DOWN,cytoplasm,Myosin Heavy Chain 10,0.8720,0.7710,0.2950,-0.5771,-43.85,0.5615
+PAFAH1B3,DOWN,cytoplasm,Platelet Activating Factor,0.9820,0.9140,0.4500,-0.5326,-41.29,0.5871
+CCDC85B,DOWN,cytoplasm,Coiled-coil Domain Containing 85B,0.7480,0.6120,0.1530,-0.5958,-44.89,0.5511
+NFIA,DOWN,nucleus,Nuclear Factor I A,0.8720,0.7940,0.3440,-0.5283,-41.04,0.5896
+COCH,DOWN,cytoplasm,Cochlin,1.4020,1.2560,0.8070,-0.5947,-44.83,0.5517
+GAMT,DOWN,nucleus,Guanidinoacetate N-methyltransferase,0.9820,0.8950,0.4480,-0.5346,-41.41,0.5859
+NT5DC2,DOWN,cytoplasm,5'-nucleotidase Domain Containing 2,0.7480,0.6370,0.1930,-0.5551,-42.60,0.5740
+NME4,DOWN,cytoplasm,NME/NM23 Nucleoside Diphosphate,1.3310,1.2180,0.7900,-0.5409,-41.78,0.5822
+COL18A1,DOWN,cytoplasm,Collagen Type XVIII Alpha 1 Chain,0.4430,0.4040,0.0460,-0.3964,-32.73,0.6727
+STAR,DOWN,cytoplasm,Steroidogenic Acute Regulatory Protein,0.4430,0.3510,0.0330,-0.4097,-33.62,0.6638

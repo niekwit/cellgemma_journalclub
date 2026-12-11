@@ -1,104 +1,60 @@
 # Compare CellGemma K562 CRISPR KO predictions with Replogle et al. 2022 genome-wide
 # Perturb-seq (K562 CRISPRi, pseudobulk z-scores vs non-targeting controls).
 #
-# For each data/hif/k562_crispr_<GENE>.csv, the predicted UP and DOWN genes are used as
+# For each <pred-dir>/k562_crispr_<GENE>.csv, the predicted UP and DOWN genes are used as
 # gene sets and tested against the full observed Perturb-seq ranking for <GENE> with fgsea.
 #
 # Usage:
-#   /usr/bin/Rscript scripts/compare_perturbseq.R <K562_gwps_normalized_bulk_01.h5ad> [outdir]
+#   /usr/bin/Rscript scripts/compare_perturbseq.R <K562_gwps_normalized_bulk_01.h5ad> \
+#     [--pred-dir=data/hif] [--outdir=results/perturbseq_comparison/<pred-dir name>] \
+#     [--highlight-file=data/kegg_hsa04066_genes.txt | --highlight-regex=<regex>] \
+#     [--highlight-name=hsa04066]
 #
-# The h5ad (375 MB) is on figshare: https://ndownloader.figshare.com/files/35773217
-# (article 10.6084/m9.figshare.20029387). Keep it outside Dropbox.
+# Highlighted genes are labelled in the predicted vs observed scatter plots.
 
+script_dir <- dirname(normalizePath(sub(
+  "^--file=",
+  "",
+  grep("^--file=", commandArgs(FALSE), value = TRUE)
+)))
+source(file.path(script_dir, "perturbseq_utils.R"))
 suppressPackageStartupMessages({
-  library(tidyverse)
   library(cowplot)
   library(ggrepel)
   library(fgsea)
-  library(rhdf5)
 })
 
-args <- commandArgs(trailingOnly = TRUE)
-h5ad <- if (length(args) >= 1) args[1] else Sys.getenv("GWPS_H5AD")
-outdir <- if (length(args) >= 2) args[2] else "results/perturbseq_comparison"
-if (h5ad == "" || !file.exists(h5ad)) {
-  stop(
-    "Give the path to K562_gwps_normalized_bulk_01.h5ad as the first argument ",
-    "(download: https://ndownloader.figshare.com/files/35773217)"
-  )
+opt <- parse_args(list(
+  `pred-dir` = "data/hif",
+  outdir = "",
+  `highlight-file` = "",
+  `highlight-regex` = "",
+  `highlight-name` = ""
+))
+pred_dir <- opt$`pred-dir`
+outdir <- if (opt$outdir != "") {
+  opt$outdir
+} else {
+  file.path("results/perturbseq_comparison", basename(pred_dir))
 }
 dir.create(outdir, recursive = TRUE, showWarnings = FALSE)
 
-pred_dir <- "data/hif"
-pathway_genes <- read_lines("data/kegg_hsa04066_genes.txt") |>
-  str_subset("^#", negate = TRUE)
-
-# ---- Perturb-seq pseudobulk ------------------------------------------------------
-decode <- function(x, cats)
-  if (is.null(cats)) as.character(x) else cats[as.integer(x) + 1]
-
-var <- h5read(h5ad, "var")
-obs <- h5read(h5ad, "obs")
-readout_genes <- decode(var$gene_name, var$`__categories`$gene_name)
-
-# Perturb-seq uses 2022 symbols (e.g. WARS, not WARS1); CellGemma uses current HGNC
-# symbols. Map the Ensembl IDs to current symbols, keeping the old one if unmapped.
-readout_ids <- decode(var$gene_id, var$`__categories`$gene_id)
-current <- suppressMessages(AnnotationDbi::mapIds(
-  org.Hs.eg.db::org.Hs.eg.db,
-  keys = readout_ids,
-  keytype = "ENSEMBL",
-  column = "SYMBOL",
-  multiVals = "first"
-))
-renamed <- !is.na(current) & current != readout_genes
-message(
-  "Updated ",
-  sum(renamed),
-  " Perturb-seq gene symbols to current HGNC symbols"
-)
-readout_genes[!is.na(current)] <- current[!is.na(current)]
-
-perts <- tibble(
-  col = seq_along(obs$gene_transcript),
-  gene_transcript = decode(
-    obs$gene_transcript,
-    obs$`__categories`$gene_transcript
-  ),
-  n_cells = as.vector(obs$num_cells_filtered),
-  remaining_expr = as.vector(obs$fold_expr),
-  energy_p = as.vector(obs$energy_test_p_value),
-  n_de_genes = as.vector(obs$anderson_darling_counts)
-) |>
-  mutate(
-    target = str_split_i(gene_transcript, "_", 2),
-    target_id = str_split_i(gene_transcript, "_", 4)
-  )
-
-# Match KO targets on current symbols as well (via the Ensembl ID in gene_transcript)
-target_current <- suppressMessages(AnnotationDbi::mapIds(
-  org.Hs.eg.db::org.Hs.eg.db,
-  keys = unique(perts$target_id),
-  keytype = "ENSEMBL",
-  column = "SYMBOL",
-  multiVals = "first"
-))
-perts <- perts |>
-  mutate(target = coalesce(unname(target_current[target_id]), target))
-
-observed_profile <- function(col) {
-  z <- h5read(h5ad, "X", index = list(NULL, col))[, 1]
-  z <- setNames(z, readout_genes)
-  z <- z[!duplicated(names(z))]
-  if (any(!is.finite(z))) {
-    message(
-      "  dropping ",
-      sum(!is.finite(z)),
-      " readout genes without a finite z-score"
-    )
-  }
-  z[is.finite(z)]
+# Default highlight: KEGG hsa04066 (HIF-1 signalling)
+if (opt$`highlight-file` == "" && opt$`highlight-regex` == "") {
+  opt$`highlight-file` <- "data/kegg_hsa04066_genes.txt"
+  if (opt$`highlight-name` == "") opt$`highlight-name` <- "hsa04066"
 }
+is_highlight <- function(genes) {
+  if (opt$`highlight-regex` != "") {
+    str_detect(genes, opt$`highlight-regex`)
+  } else {
+    genes %in% str_subset(read_lines(opt$`highlight-file`), "^#", negate = TRUE)
+  }
+}
+highlight_name <- if (opt$`highlight-name` != "") opt$`highlight-name` else
+  "highlight"
+
+ps <- load_perturbseq(opt$h5ad)
 
 # ---- Predictions -----------------------------------------------------------------
 pred_files <- list.files(pred_dir, "^k562_crispr_.*\\.csv$", full.names = TRUE)
@@ -108,21 +64,19 @@ results <- list()
 scatter_data <- list()
 
 for (f in pred_files) {
-  ko <- toupper(str_match(basename(f), "^k562_crispr_(.+)\\.csv$")[, 2])
+  ko <- ko_from_file(f)
   # Several guides can target one gene: take the one with the strongest knockdown
-  pert <- perts |>
-    filter(target == ko) |>
-    slice_min(remaining_expr, n = 1, with_ties = FALSE)
+  pert <- match_perturbation(ps, ko)
   if (nrow(pert) == 0) {
     message("Skipping ", ko, ": not perturbed in the Perturb-seq data")
     next
   }
   message("Comparing ", ko, " (", pert$gene_transcript, ")")
 
-  z <- observed_profile(pert$col)
+  z <- observed_profile(ps, pert$col)
   # Exclude the KO'd gene itself: its own knockdown is trivially "predicted"
   pred <- read_csv(f, show_col_types = FALSE) |>
-    filter(toupper(gene) != ko)
+    filter(!toupper(gene) %in% c(ko, names(ko_aliases)[ko_aliases == ko]))
   sets <- list(
     UP = intersect(pred$gene[pred$direction == "UP"], names(z)),
     DOWN = intersect(pred$gene[pred$direction == "DOWN"], names(z))
@@ -147,7 +101,7 @@ for (f in pred_files) {
   sc <- pred |>
     select(gene, direction, delta_log_expr) |>
     inner_join(tibble(gene = names(z), observed_z = z), by = "gene") |>
-    mutate(ko = ko, in_pathway = gene %in% pathway_genes)
+    mutate(ko = ko, highlighted = is_highlight(gene))
   scatter_data[[ko]] <- sc
 
   # ---- Per-KO figure: enrichment curves + predicted vs observed scatter ----------
@@ -172,9 +126,9 @@ for (f in pred_files) {
   p_scatter <- ggplot(sc, aes(delta_log_expr, observed_z, colour = direction)) +
     geom_hline(yintercept = 0, colour = "grey70") +
     geom_vline(xintercept = 0, colour = "grey70") +
-    geom_point(aes(shape = in_pathway), size = 2) +
+    geom_point(aes(shape = highlighted), size = 2) +
     geom_text_repel(
-      data = filter(sc, in_pathway),
+      data = filter(sc, highlighted),
       aes(label = gene),
       size = 3,
       show.legend = FALSE
@@ -182,7 +136,8 @@ for (f in pred_files) {
     scale_colour_manual(values = c(UP = "#B2182B", DOWN = "#2166AC")) +
     scale_shape_manual(
       values = c(`FALSE` = 16, `TRUE` = 17),
-      name = "hsa04066"
+      name = highlight_name,
+      drop = FALSE
     ) +
     labs(
       title = "Predicted vs observed",
