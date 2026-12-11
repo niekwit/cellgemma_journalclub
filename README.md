@@ -69,3 +69,27 @@ Outputs in `results/specificity/`:
 - `baseline.pdf`: CellGemma vs the mean-response baseline at each KO's own profile
 - `redundancy.pdf`: pairwise similarity of the predictions vs of the observed profiles
 - `specificity_summary.tsv`, `best_matches.tsv`, `cross_scores.tsv`, `redundancy_pairs.tsv`
+
+### PHD inhibitors vs EGLN KO: `scripts/drug_vs_ko.R`
+
+Roxadustat, daprodustat and DMOG all inhibit the EGLN/PHD prolyl hydroxylases, so their simulated
+response should resemble EGLN loss of function. Three tests:
+
+1. **HIF activation** — Fisher test for HALLMARK_HYPOXIA (Liberzon et al. 2015,
+   [doi:10.1016/j.cels.2015.12.004](https://doi.org/10.1016/j.cels.2015.12.004), via `msigdbr`) and
+   KEGG hsa04066 genes among the predicted UP and DOWN genes. Uses the full 45-gene lists against a
+   ~20,000 protein-coding universe, so it does not depend on the Perturb-seq screen at all.
+2. **Agreement between predictions** — pairwise similarity of signed gene sets, drug vs drug, drug
+   vs EGLN KO, and KO vs KO.
+3. **Connectivity Map query** — each signature scored against all ~11,000 K562 perturbations,
+   reporting where EGLN1/2/3, VHL, CUL2 and ELOB rank.
+
+The drug simulations are A549 and the screen is K562, so test 3 crosses cell lines; the EGLN
+knockdowns also have almost no effect in K562. Test 1 avoids both problems.
+
+```bash
+/usr/bin/Rscript scripts/drug_vs_ko.R $H   # --pred-dirs=... --universe-size=20000
+```
+
+Outputs in `results/drug_vs_ko/`: `hypoxia_enrichment.pdf` (hit genes labelled on each bar),
+`prediction_similarity.pdf`, `cmap_query.pdf`, and the matching TSV tables.

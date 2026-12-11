@@ -131,3 +131,45 @@ match_perturbation <- function(ps, ko) {
 
 # ZNF genes: C2H2 zinc-finger genes with ZNF/ZFP/ZSCAN/ZKSCAN/ZIK/ZIM symbols
 znf_regex <- "^(ZNF|ZFP|ZSCAN|ZKSCAN|ZIK|ZIM)[0-9]+[A-Z]?$"
+
+# Row index of each gene in the readout (first occurrence wins, as in
+# observed_profile)
+gene_row_index <- function(ps) {
+  rows <- setNames(seq_along(ps$readout_genes), ps$readout_genes)
+  rows[!duplicated(names(rows))]
+}
+
+# Score every perturbation in the screen against each signature: the mean
+# percentile rank of its up genes minus that of its down genes, within that
+# perturbation's profile. Rank-based, so perturbations with globally large
+# effects are not favoured. `sets` is a named list of list(up =, down =).
+# Returns a signatures x perturbations matrix.
+scan_signatures <- function(ps, sets, chunk_size = 1000) {
+  gene_rows <- gene_row_index(ps)
+  n_perts <- nrow(ps$perts)
+  scores <- matrix(
+    NA_real_,
+    nrow = length(sets),
+    ncol = n_perts,
+    dimnames = list(names(sets), ps$perts$gene_transcript)
+  )
+  chunks <- split(seq_len(n_perts), ceiling(seq_len(n_perts) / chunk_size))
+  for (cols in chunks) {
+    m <- h5read(ps$h5ad, "X", index = list(NULL, cols))
+    # Non-finite z-scores are rare; 0 is the neutral value
+    m[!is.finite(m)] <- 0
+    r <- matrixStats::colRanks(
+      m,
+      ties.method = "average",
+      preserveShape = TRUE
+    ) /
+      nrow(m)
+    for (i in seq_along(sets)) {
+      up <- gene_rows[intersect(sets[[i]]$up, names(gene_rows))]
+      down <- gene_rows[intersect(sets[[i]]$down, names(gene_rows))]
+      scores[i, cols] <- colMeans(r[up, , drop = FALSE]) -
+        colMeans(r[down, , drop = FALSE])
+    }
+  }
+  scores
+}
