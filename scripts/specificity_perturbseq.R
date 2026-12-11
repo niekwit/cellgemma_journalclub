@@ -62,6 +62,16 @@ pred_files <- str_split_1(opt$`pred-dirs`, ",") |>
   bind_rows() |>
   mutate(ko = map_chr(file, ko_from_file))
 
+# Scores are looked up by KO name, so duplicates across directories would
+# silently resolve to the first prediction and break the plot factor levels
+dup <- unique(pred_files$ko[duplicated(pred_files$ko)])
+if (length(dup) > 0) {
+  stop(
+    "The same KO appears in more than one --pred-dirs directory: ",
+    paste(dup, collapse = ", ")
+  )
+}
+
 preds <- pred_files |>
   mutate(
     sets = map2(file, ko, function(f, k) {
@@ -160,7 +170,9 @@ rank_of <- function(ko, col, reference) {
     rank = sum(s > scores[ko, col]) + 1L,
     n = length(reference),
     percentile = 100 * mean(s <= scores[ko, col]),
-    p_emp = (1 + sum(s >= scores[ko, col])) / (1 + length(reference))
+    # `reference` includes the matched column, so this is already the inclusive
+    # empirical tail probability: a unique best match gives 1/N, not 0
+    p_emp = mean(s >= scores[ko, col])
   )
 }
 
@@ -246,7 +258,38 @@ pairs <- combn(names(observed_sets), 2, simplify = FALSE) |>
   bind_rows()
 write_tsv(pairs, file.path(opt$outdir, "redundancy_pairs.tsv"))
 
-pair_test <- wilcox.test(pairs$predicted, pairs$observed, paired = TRUE)
+# The 66 pairs are not independent: each KO appears in 11 of them. Resample
+# KOs, not pairs, and recompute the pairwise statistics within each resample.
+obs_jaccard <- outer(
+  names(observed_sets),
+  names(observed_sets),
+  Vectorize(\(a, b) jaccard(observed_sets[[a]], observed_sets[[b]]))
+)
+dimnames(obs_jaccard) <- list(names(observed_sets), names(observed_sets))
+
+set.seed(42)
+boot_diff <- replicate(2000, {
+  ko_sample <- sample(names(observed_sets), replace = TRUE)
+  ij <- combn(length(ko_sample), 2)
+  # Drop self-pairs created by resampling the same KO twice
+  keep <- ko_sample[ij[1, ]] != ko_sample[ij[2, ]]
+  idx <- cbind(ko_sample[ij[1, keep]], ko_sample[ij[2, keep]])
+  median(pred_jaccard[idx]) - median(obs_jaccard[idx])
+})
+boot_ci <- quantile(boot_diff, c(0.025, 0.975), na.rm = TRUE)
+message(
+  "Median Jaccard: predicted ",
+  signif(median(pairs$predicted), 3),
+  ", observed ",
+  signif(median(pairs$observed), 3),
+  "; difference ",
+  signif(median(pairs$predicted) - median(pairs$observed), 3),
+  " (95% CI ",
+  signif(boot_ci[1], 3),
+  " to ",
+  signif(boot_ci[2], 3),
+  ", KO-level bootstrap)"
+)
 
 # ---- Figures ---------------------------------------------------------------------
 group_cols <- c(hif = "#2166AC", hush = "#B2182B")
@@ -424,9 +467,12 @@ p_cmp <- pairs |>
   labs(
     title = "Pairwise similarity between KOs",
     subtitle = sprintf(
-      "%d pairs, paired Wilcoxon p = %.2g",
+      "%d pairs from %d KOs; median difference %.3f (95%% CI %.3f to %.3f)",
       nrow(pairs),
-      pair_test$p.value
+      length(observed_sets),
+      median(pairs$predicted) - median(pairs$observed),
+      boot_ci[1],
+      boot_ci[2]
     ),
     x = NULL,
     y = "Jaccard of signed gene sets"
