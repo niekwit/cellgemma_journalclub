@@ -1,0 +1,3 @@
+ko	gene	direction	compartment	description	untreated_log_expr	global_mean_log_expr	predicted_log_expr	delta_log_expr	pct_change	fold_change
+MORC2	ZKSCAN1	UP	nucleus	Zinc Finger with KRAB and SCAN	0.607	0.684	1.083	0.4756	60.9	1.609
+TASOR2	ZNF430	UP	nucleus	Zinc-Finger ZNF430	0.246	0.275	0.656	0.41	50.68	1.5068

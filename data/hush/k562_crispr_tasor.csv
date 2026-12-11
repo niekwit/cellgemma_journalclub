@@ -1,0 +1,91 @@
+gene,direction,compartment,description,untreated_log_expr,global_mean_log_expr,predicted_log_expr,delta_log_expr,pct_change,fold_change
+BLVRB,UP,cytoplasm,Biliverdin Reductase B,0.4430,0.5170,1.1810,0.7385,109.28,2.0928
+ALAS2,UP,cytoplasm,Heme Synthesis Enzyme ALAS2,0.0000,0.1610,0.8100,0.8103,124.86,2.2486
+TCF4,UP,cytoplasm,Transcription Factor 4,0.7480,0.8690,1.5150,0.7662,115.16,2.1516
+GYPB,UP,surface,Glycophorin B Red-Cell Coat,0.9820,1.1160,1.7460,0.7637,114.62,2.1462
+CRYM,UP,cytoplasm,Mu-Crystallin Thyroid Binder,0.0000,0.0660,0.6880,0.6877,98.91,1.9891
+CTSL,UP,cytoplasm,Cathepsin L,0.4430,0.5860,1.2000,0.7573,113.25,2.1325
+CPXM1,UP,surface,CPXM1 Matrix Metallocarboxypeptidase,0.0000,0.0930,0.7010,0.7006,101.50,2.0150
+SLC25A37,UP,cytoplasm,Mitoferrin-1 Iron Importer,0.6070,0.7050,1.3070,0.6998,101.33,2.0133
+PSAP,UP,cytoplasm,Prosaposin Lysosomal Factor,0.2460,0.4220,1.0030,0.7574,113.27,2.1327
+HBZ,UP,cytoplasm,Embryonic Zeta-Globin,2.1740,2.3310,2.9110,0.7370,108.97,2.0897
+FAM178B,UP,nucleus,Family with Sequence Similarity 178,0.6070,0.5910,1.1580,0.5504,73.39,1.7339
+FEZ1,UP,cytoplasm,Fasciculation and Elongation,0.2460,0.2910,0.8470,0.6012,82.43,1.8243
+SLC7A8,UP,surface,LAT2 Surface Transporter,0.0000,0.1170,0.6630,0.6625,93.96,1.9396
+NARF,UP,nucleus,Nuclear Prelamin A Recognition Factor,0.2460,0.3300,0.8560,0.6105,84.14,1.8414
+BTG1,UP,nucleus,BTG1 Anti-Proliferation Brake,0.8720,1.1650,1.6890,0.8170,126.37,2.2637
+ASRGL1,UP,cytoplasm,Asparaginase and Isoaspartyl,0.4430,0.5040,1.0160,0.5729,77.34,1.7734
+MDK,UP,surface,Midkine Secreted Signal,0.7480,0.9070,1.4000,0.6514,91.82,1.9182
+MYLIP,UP,cytoplasm,Myosin Regulatory Light Chain,0.2460,0.3230,0.8110,0.5649,75.93,1.7593
+FAXDC2,UP,cytoplasm,Fatty Acid Hydroxylase Domain,0.0000,0.0410,0.5240,0.5243,68.93,1.6893
+MFGE8,UP,cytoplasm,Milk Fat Globule EGF and Factor,0.2460,0.2800,0.7600,0.5139,67.18,1.6718
+PRG2,UP,cytoplasm,"Proteoglycan 2, Pro Eosinophil",0.0000,0.0520,0.5270,0.5267,69.33,1.6933
+TUBA1A,UP,cytoplasm,Tubulin Alpha 1a,0.0000,0.1330,0.6050,0.6050,83.13,1.8313
+MT-CYB,UP,cytoplasm,Mitochondrial Cytochrome b,4.4070,4.4460,4.8960,0.4888,63.04,1.6304
+SMIM14,UP,cytoplasm,Small Integral Membrane Protein 14,0.0000,0.0750,0.5200,0.5195,68.12,1.6812
+ACP5,UP,cytoplasm,"Acid Phosphatase 5, Tartrate Resistant",0.0000,0.0800,0.5200,0.5198,68.17,1.6817
+NENF,UP,surface,Neudesin Neurotrophic Factor,0.7480,0.7810,1.2150,0.4665,59.44,1.5944
+TSC22D1,UP,nucleus,TSC22 Domain Family Member 1,0.2460,0.3940,0.8250,0.5791,78.44,1.7844
+LGALS1,UP,surface,Galectin-1 Surface Lectin,0.8720,1.0610,1.4870,0.6144,84.85,1.8485
+TAC3,UP,cytoplasm,Tachykinin Precursor 3,0.0000,0.0480,0.4710,0.4714,60.22,1.6022
+APOC1,UP,cytoplasm,Apolipoprotein C1,2.0390,1.9700,2.3920,0.3531,42.35,1.4235
+LBH,UP,cytoplasm,LBH Regulator of Wnt Signaling Pathway,0.0000,0.0630,0.4850,0.4846,62.35,1.6235
+PKHD1L1,UP,cytoplasm,PKHD1 Like 1,0.0000,0.0190,0.4330,0.4331,54.20,1.5420
+HBG2,UP,cytoplasm,Fetal Hemoglobin Gamma-2,3.1230,3.0780,3.4860,0.3626,43.71,1.4371
+HBA1,UP,cytoplasm,Adult Hemoglobin Alpha-1,0.8720,0.8750,1.2610,0.3891,47.57,1.4757
+MYL4,UP,surface,Myosin Light Chain 4,1.4020,1.3710,1.7550,0.3528,42.30,1.4230
+FADS1,UP,cytoplasm,Fatty Acid Desaturase 1,0.0000,0.0000,0.3800,0.3802,46.26,1.4626
+POLD4,UP,cytoplasm,"DNA Polymerase Delta 4, Accessory",0.0000,0.1040,0.4750,0.4746,60.74,1.6074
+MT-CO3,UP,cytoplasm,Cytochrome c Oxidase III (CO3),5.6600,5.6310,6.0010,0.3406,40.58,1.4058
+SPARC,UP,cytoplasm,Secreted Protein Acidic and,0.0000,0.0300,0.3960,0.3963,48.63,1.4863
+CD59,UP,surface,CD59 Molecule (CD59 Blood Group),0.2460,0.3020,0.6630,0.4170,51.74,1.5174
+CBX5,UP,nucleus,Chromobox 5,1.2550,1.3850,1.7460,0.4916,63.49,1.6349
+CD63,UP,surface,CD63 Tetraspanin Membrane Coat,1.8390,1.9980,2.3550,0.5157,67.48,1.6748
+EMP2,UP,nucleus,Epithelial Membrane Protein 2,0.0000,0.0130,0.3590,0.3592,43.22,1.4322
+MT-ND3,UP,cytoplasm,Mitochondrially Encoded,4.1790,4.1390,4.4750,0.2952,34.34,1.3434
+MT-CO2,UP,cytoplasm,Mitochondrially Encoded Cytochrome,5.4500,5.4270,5.7290,0.2794,32.23,1.3223
+TKT,DOWN,nucleus,Transketolase,2.0020,1.8950,1.0840,-0.9177,-60.06,0.3994
+CALR,DOWN,surface,Calreticulin 'Eat-Me' Flag,2.5630,2.4310,1.6240,-0.9390,-60.90,0.3910
+VIM,DOWN,cytoplasm,Vimentin Structural Filament,2.3480,2.4050,1.6230,-0.7248,-51.56,0.4844
+NOLC1,DOWN,nucleus,Nucleolar Scaffold NOLC1,1.7940,1.6320,0.8580,-0.9361,-60.78,0.3922
+ODC1,DOWN,cytoplasm,Ornithine Decarboxylase (MYC),2.1740,2.0120,1.2420,-0.9320,-60.62,0.3938
+HSPA8,DOWN,cytoplasm,HSC70 Constitutive Chaperone,2.9050,2.6780,1.9300,-0.9750,-62.28,0.3772
+CCT5,DOWN,cytoplasm,Chaperonin Containing TCP1 Subunit 5,2.6050,2.5250,1.7850,-0.8196,-55.94,0.4406
+SRSF2,DOWN,nucleus,Serine and Arginine Rich RNA,2.1420,2.0030,1.2700,-0.8726,-58.21,0.4179
+PRMT1,DOWN,nucleus,Protein Arginine Methyltransferase 1,1.9640,1.8200,1.1230,-0.8405,-56.85,0.4315
+ENO1,DOWN,cytoplasm,Enolase 1,2.8580,2.7080,2.0120,-0.8458,-57.08,0.4292
+NPM1,DOWN,nucleus,Nucleophosmin Growth Hub,3.8550,3.6690,2.9940,-0.8609,-57.72,0.4228
+RAN,DOWN,nucleus,"RAN, Member RAS Oncogene Family",3.1590,3.0170,2.3650,-0.7944,-54.81,0.4519
+HSP90AB1,DOWN,cytoplasm,HSP90-Beta Folding Chaperone,3.7690,3.6330,2.9840,-0.7843,-54.36,0.4564
+PTMA,DOWN,nucleus,Prothymosin-Alpha Chromatin,3.8720,3.6130,2.9730,-0.8990,-59.30,0.4070
+HSP90AA1,DOWN,cytoplasm,HSP90-Alpha Chaperone,3.4540,3.3180,2.6860,-0.7678,-53.60,0.4640
+NCL,DOWN,nucleus,Nucleolin Ribosome Hub,3.3910,3.1890,2.5610,-0.8293,-56.36,0.4364
+C1QBP,DOWN,cytoplasm,Mitochondrial Protein Factory,2.4730,2.2830,1.6590,-0.8144,-55.71,0.4429
+HSPD1,DOWN,cytoplasm,HSP60 Mitochondrial Chaperone,3.4090,3.1890,2.5710,-0.8379,-56.74,0.4326
+HNRNPA2B1,DOWN,nucleus,hnRNP RNA Splicing Factor A2/B1,3.1830,3.0540,2.4410,-0.7420,-52.38,0.4762
+EIF4A1,DOWN,cytoplasm,Translation Factor 4A1,2.4490,2.3930,1.7970,-0.6523,-47.92,0.5208
+SET,DOWN,nucleus,SET Nuclear Signaling Regulator,3.3230,3.2330,2.6450,-0.6779,-49.23,0.5077
+GAPDH,DOWN,cytoplasm,GAPDH Glycolytic Dehydrogenase,3.4270,3.2750,2.6980,-0.7293,-51.78,0.4822
+MIF,DOWN,surface,MIF Secreted Cytokine Signal,2.8090,2.6320,2.0600,-0.7490,-52.72,0.4728
+DDX21,DOWN,nucleus,DExD-box Helicase 21,1.7940,1.6540,1.0870,-0.7063,-50.65,0.4935
+EEF2,DOWN,cytoplasm,Elongation Factor eEF2,3.2060,3.0880,2.5230,-0.6830,-49.49,0.5051
+HSPE1,DOWN,cytoplasm,HSP10 Mitochondrial Co-Chaperone,3.0340,2.7970,2.2400,-0.7939,-54.79,0.4521
+PHB2,DOWN,cytoplasm,Prohibitin-2 Inner Mito Scaffold,1.7460,1.5820,1.0320,-0.7144,-51.05,0.4895
+TIMM13,DOWN,cytoplasm,Translocase of Inner Mitochondrial,2.0390,1.9010,1.3580,-0.6814,-49.41,0.5059
+NME1,DOWN,cytoplasm,Nucleoside Kinase A (NME1),2.4490,2.2770,1.7500,-0.6995,-50.32,0.4968
+TUFM,DOWN,cytoplasm,Tu Translation Elongation Factor,1.8390,1.7520,1.2240,-0.6149,-45.93,0.5407
+TOMM5,DOWN,cytoplasm,Translocase of Outer Mitochondrial,1.8820,1.7390,1.2200,-0.6623,-48.43,0.5157
+RANBP1,DOWN,nucleus,Ran-GTP Nuclear Transport,3.6950,3.5340,3.0180,-0.6777,-49.22,0.5078
+CYCS,DOWN,cytoplasm,"Cytochrome C, Somatic",2.1090,1.9810,1.4830,-0.6255,-46.50,0.5350
+SERBP1,DOWN,cytoplasm,SERPINE1 mRNA Binding Protein 1,2.7400,2.5890,2.0950,-0.6447,-47.52,0.5248
+YRDC,DOWN,cytoplasm,yrdC,1.1720,1.1240,0.6350,-0.5368,-41.54,0.5846
+PHB1,DOWN,cytoplasm,Prohibitin 1,2.1420,2.0000,1.5210,-0.6211,-46.26,0.5374
+TOMM40,DOWN,cytoplasm,Mitochondrial Import Pore,2.0020,1.8890,1.4160,-0.5857,-44.33,0.5567
+HNRNPDL,DOWN,nucleus,hnRNP RNA Splicing Factor D Like,1.9240,1.8090,1.3420,-0.5822,-44.13,0.5587
+SRSF7,DOWN,nucleus,Serine and Arginine Rich RNA,2.1090,1.9780,1.5140,-0.5951,-44.85,0.5515
+CCT6A,DOWN,cytoplasm,Chaperonin Containing TCP1 Subunit 6A,2.3480,2.2260,1.7650,-0.5829,-44.17,0.5583
+PPA1,DOWN,cytoplasm,Pyrophosphatase Energy Driver,2.3750,2.2260,1.7690,-0.6056,-45.43,0.5457
+RPS26,DOWN,cytoplasm,Ribosomal Subunit S26,2.5410,2.4270,1.9720,-0.5688,-43.38,0.5662
+SYNCRIP,DOWN,nucleus,Synaptotagmin Binding Cytoplasmic,1.8390,1.7130,1.2690,-0.5699,-43.44,0.5656
+TCP1,DOWN,nucleus,T-complex 1,2.2060,2.0830,1.6410,-0.5644,-43.13,0.5687
+STIP1,DOWN,cytoplasm,Stress Induced Phosphoprotein 1,1.7940,1.6750,1.2350,-0.5586,-42.80,0.5720

@@ -1,0 +1,91 @@
+gene,direction,compartment,description,untreated_log_expr,global_mean_log_expr,predicted_log_expr,delta_log_expr,pct_change,fold_change
+TNNT1,UP,cytoplasm,"Troponin T1, Slow Skeletal Type",0.4430,0.4630,1.1290,0.6861,98.60,1.9860
+FAM178B,UP,nucleus,Family with Sequence Similarity 178,0.6070,0.5910,1.2340,0.6270,87.20,1.8720
+BTG1,UP,nucleus,BTG1 Anti-Proliferation Brake,0.8720,1.1650,1.8030,0.9307,153.63,2.5363
+BLVRB,UP,cytoplasm,Biliverdin Reductase B,0.4430,0.5170,1.1330,0.6902,99.41,1.9941
+MDK,UP,surface,Midkine Secreted Signal,0.7480,0.9070,1.5230,0.7748,117.02,2.1702
+ID1,UP,nucleus,Inhibitor of DNA Binding 1,0.4430,0.4850,1.0930,0.6501,91.57,1.9157
+H1-2,UP,nucleus,Linker Histone H1.2,2.4000,2.2730,2.8640,0.4643,59.09,1.5909
+H2BC9,UP,nucleus,H2B Clustered Histone 9,0.2460,0.2710,0.8460,0.6006,82.32,1.8232
+C12ORF57,UP,nucleus,Chromosome 12 Open Reading Frame 57,0.9820,1.0630,1.6370,0.6548,92.48,1.9248
+PRDX2,UP,cytoplasm,Peroxiredoxin 2,1.8820,1.8210,2.3860,0.5038,65.50,1.6550
+CPXM1,UP,surface,CPXM1 Matrix Metallocarboxypeptidase,0.0000,0.0930,0.6510,0.6508,91.71,1.9171
+SH3BGRL3,UP,nucleus,SH3 Domain Binding Glutamate Rich,0.7480,0.9820,1.5290,0.7809,118.34,2.1834
+TKFC,UP,nucleus,Triokinase and FMN Cyclase,0.2460,0.2600,0.7880,0.5423,72.00,1.7200
+CD63,UP,surface,CD63 Tetraspanin Membrane Coat,1.8390,1.9980,2.5110,0.6717,95.76,1.9576
+H2AC6,UP,nucleus,H2A Clustered Histone 6,1.3310,1.2910,1.8020,0.4711,60.18,1.6018
+AQP3,UP,surface,Aquaporin-3 Water Channel,0.2460,0.2700,0.7780,0.5328,70.37,1.7037
+AIF1,UP,cytoplasm,Allograft Inflammatory Factor 1,0.0000,0.0890,0.5620,0.5623,75.47,1.7547
+MT-CYB,UP,cytoplasm,Mitochondrial Cytochrome b,4.4070,4.4460,4.9150,0.5081,66.21,1.6621
+LGALS1,UP,surface,Galectin-1 Surface Lectin,0.8720,1.0610,1.5210,0.6489,91.34,1.9134
+SLC25A37,UP,cytoplasm,Mitoferrin-1 Iron Importer,0.6070,0.7050,1.1640,0.5572,74.58,1.7458
+IGFBP2,UP,cytoplasm,Insulin Like Growth Factor Binding,0.4430,0.5230,0.9790,0.5368,71.05,1.7105
+NENF,UP,surface,Neudesin Neurotrophic Factor,0.7480,0.7810,1.2240,0.4758,60.93,1.6093
+TRAPPC6A,UP,cytoplasm,Trafficking Protein Particle,0.6070,0.7260,1.1660,0.5588,74.86,1.7486
+NTS,UP,cytoplasm,Neurotensin,0.0000,0.0340,0.4640,0.4637,58.99,1.5899
+SERPINB9,UP,nucleus,Serpin Family B Member 9,0.2460,0.2750,0.7020,0.4560,57.78,1.5778
+CRYM,UP,cytoplasm,Mu-Crystallin Thyroid Binder,0.0000,0.0660,0.4920,0.4920,63.56,1.6356
+GRAP2,UP,cytoplasm,GRB2 Related Adaptor Protein 2,0.0000,0.0130,0.4380,0.4382,54.99,1.5499
+BBLN,UP,cytoplasm,Bublin Coiled Coil Protein,1.4020,1.4810,1.9050,0.5033,65.42,1.6542
+RNASE1,UP,cytoplasm,Ribonuclease A Family Member 1,0.2460,0.2810,0.6990,0.4529,57.29,1.5729
+MT-ND3,UP,cytoplasm,Mitochondrially Encoded,4.1790,4.1390,4.5530,0.3732,45.24,1.4524
+APOC1,UP,cytoplasm,Apolipoprotein C1,2.0390,1.9700,2.3830,0.3438,41.03,1.4103
+H3C10,UP,nucleus,H3 Clustered Histone 10,0.2460,0.3140,0.7170,0.4715,60.24,1.6024
+TUBA1A,UP,cytoplasm,Tubulin Alpha 1a,0.0000,0.1330,0.5300,0.5301,69.91,1.6991
+SLC39A8,UP,surface,SLC39A8 Transporter,0.7480,0.7640,1.1520,0.4036,49.72,1.4972
+BSDC1,UP,cytoplasm,BSD Domain Containing 1,0.4430,0.5600,0.9460,0.5031,65.38,1.6538
+MT-ND4,UP,cytoplasm,Mitochondrial Complex I (ND4),4.9290,4.8790,5.2640,0.3351,39.81,1.3981
+MT-CO3,UP,cytoplasm,Cytochrome c Oxidase III (CO3),5.6600,5.6310,6.0100,0.3496,41.85,1.4185
+MS4A2,UP,cytoplasm,Membrane Spanning 4-domains A2,0.0000,0.0260,0.4000,0.3996,49.12,1.4912
+H3-3A,UP,nucleus,H3.3 Histone A,3.0730,3.0750,3.4470,0.3737,45.31,1.4531
+GALNT6,UP,cytoplasm,N-acetylgalactosaminyltransferase 6,0.2460,0.2730,0.6440,0.3985,48.96,1.4896
+PRDX5,UP,cytoplasm,Peroxiredoxin 5,1.2550,1.3430,1.7090,0.4546,57.55,1.5755
+HBA1,UP,cytoplasm,Adult Hemoglobin Alpha-1,0.8720,0.8750,1.2330,0.3612,43.51,1.4351
+MT-ND1,UP,cytoplasm,Mitochondrial Complex I (ND1),4.2210,4.1800,4.5210,0.2998,34.96,1.3496
+ETV7,UP,nucleus,ETS Variant Transcription Factor 7,0.0000,0.0050,0.3270,0.3266,38.62,1.3862
+ACRBP,UP,nucleus,Acrosin Binding Protein,0.0000,0.0090,0.3300,0.3299,39.08,1.3908
+APOE,DOWN,cytoplasm,Apolipoprotein E,2.7400,2.8450,2.0350,-0.7043,-50.55,0.4945
+VIM,DOWN,cytoplasm,Vimentin Structural Filament,2.3480,2.4050,1.5980,-0.7500,-52.76,0.4724
+COMT,DOWN,cytoplasm,catechol-O-methyltransferase,1.8390,1.7730,0.9890,-0.8497,-57.25,0.4275
+PSMG1,DOWN,cytoplasm,Proteasome Assembly Chaperone 1,1.9640,1.8890,1.1340,-0.8295,-56.37,0.4363
+NONO,DOWN,nucleus,non-POU Domain Containing Octamer,1.4020,1.4000,0.6940,-0.7075,-50.71,0.4929
+CCT5,DOWN,cytoplasm,Chaperonin Containing TCP1 Subunit 5,2.6050,2.5250,1.8260,-0.7793,-54.13,0.4587
+PYCR1,DOWN,cytoplasm,Pyrroline-5-carboxylate Reductase 1,1.1720,1.0610,0.3670,-0.8045,-55.27,0.4473
+STIP1,DOWN,cytoplasm,Stress Induced Phosphoprotein 1,1.7940,1.6750,0.9830,-0.8113,-55.57,0.4443
+HSP90AA1,DOWN,cytoplasm,HSP90-Alpha Chaperone,3.4540,3.3180,2.6300,-0.8240,-56.13,0.4387
+MRPL41,DOWN,cytoplasm,Mitochondrial Ribosome L41,2.0020,1.9140,1.2290,-0.7734,-53.86,0.4614
+TOMM40,DOWN,cytoplasm,Mitochondrial Import Pore,2.0020,1.8890,1.2160,-0.7861,-54.44,0.4556
+PTGES3,DOWN,cytoplasm,Prostaglandin E Synthase 3,2.5410,2.4230,1.7580,-0.7830,-54.30,0.4570
+SYNCRIP,DOWN,nucleus,Synaptotagmin Binding Cytoplasmic,1.8390,1.7130,1.0710,-0.7685,-53.63,0.4637
+HNRNPA3,DOWN,nucleus,hnRNP RNA Splicing Factor A3,2.1420,2.0650,1.4230,-0.7189,-51.27,0.4873
+SET,DOWN,nucleus,SET Nuclear Signaling Regulator,3.3230,3.2330,2.5970,-0.7254,-51.59,0.4841
+HNRNPDL,DOWN,nucleus,hnRNP RNA Splicing Factor D Like,1.9240,1.8090,1.1780,-0.7455,-52.55,0.4745
+FUBP1,DOWN,nucleus,Far Upstream Element Binding Protein 1,0.8720,0.7920,0.1760,-0.6958,-50.13,0.4987
+CACYBP,DOWN,cytoplasm,Calcyclin Binding Protein,2.0750,1.9290,1.3210,-0.7537,-52.94,0.4706
+NCL,DOWN,nucleus,Nucleolin Ribosome Hub,3.3910,3.1890,2.5900,-0.8009,-55.11,0.4489
+HNRNPA2B1,DOWN,nucleus,hnRNP RNA Splicing Factor A2/B1,3.1830,3.0540,2.4590,-0.7232,-51.48,0.4852
+PAICS,DOWN,cytoplasm,Purine Synthesis Enzyme PAICS,2.0750,1.9210,1.3280,-0.7462,-52.58,0.4742
+HNRNPU,DOWN,nucleus,hnRNP RNA Splicing Factor U,2.8900,2.7960,2.2110,-0.6788,-49.28,0.5072
+CCT6A,DOWN,cytoplasm,Chaperonin Containing TCP1 Subunit 6A,2.3480,2.2260,1.6440,-0.7039,-50.53,0.4947
+TCP1,DOWN,nucleus,T-complex 1,2.2060,2.0830,1.5080,-0.6974,-50.21,0.4979
+METTL5,DOWN,nucleus,"Methyltransferase 5, N6-adenosine",1.5890,1.5650,1.0010,-0.5880,-44.46,0.5554
+SFPQ,DOWN,nucleus,RNA Splicing Factor Proline and,2.4960,2.4100,1.8590,-0.6377,-47.15,0.5285
+SRSF2,DOWN,nucleus,Serine and Arginine Rich RNA,2.1420,2.0030,1.4700,-0.6723,-48.95,0.5105
+HSPE1,DOWN,cytoplasm,HSP10 Mitochondrial Co-Chaperone,3.0340,2.7970,2.2790,-0.7546,-52.98,0.4702
+HSPD1,DOWN,cytoplasm,HSP60 Mitochondrial Chaperone,3.4090,3.1890,2.6740,-0.7351,-52.05,0.4795
+C1QBP,DOWN,cytoplasm,Mitochondrial Protein Factory,2.4730,2.2830,1.7750,-0.6985,-50.27,0.4973
+SNRPD1,DOWN,nucleus,Spliceosome Core Sm-D1,2.2360,2.1370,1.6340,-0.6018,-45.22,0.5478
+TKT,DOWN,nucleus,Transketolase,2.0020,1.8950,1.3960,-0.6064,-45.47,0.5453
+NOLC1,DOWN,nucleus,Nucleolar Scaffold NOLC1,1.7940,1.6320,1.1380,-0.6558,-48.10,0.5190
+HSP90AB1,DOWN,cytoplasm,HSP90-Beta Folding Chaperone,3.7690,3.6330,3.1390,-0.6293,-46.70,0.5330
+PABPC4,DOWN,cytoplasm,mRNA Poly(A) Stabilizer,1.7460,1.6250,1.1400,-0.6066,-45.48,0.5452
+XRCC5,DOWN,nucleus,X-ray Repair Cross Complementing 5,2.2060,2.1450,1.6710,-0.5347,-41.42,0.5858
+HSPA8,DOWN,cytoplasm,HSC70 Constitutive Chaperone,2.9050,2.6780,2.2090,-0.6963,-50.16,0.4984
+TOMM22,DOWN,cytoplasm,Translocase of Outer Mitochondrial,1.5890,1.5210,1.0610,-0.5275,-40.99,0.5901
+HNRNPC,DOWN,nucleus,hnRNP RNA Splicing Factor C,2.6450,2.5740,2.1150,-0.5300,-41.14,0.5886
+HNRNPD,DOWN,nucleus,hnRNP RNA Splicing Factor D,2.1090,2.0350,1.5830,-0.5264,-40.93,0.5907
+RPL7L1,DOWN,cytoplasm,Ribosomal Subunit L7 Like 1,1.5300,1.5090,1.0570,-0.4731,-37.69,0.6231
+ANP32B,DOWN,nucleus,Histone Chaperone ANP32B,2.6650,2.5040,2.0530,-0.6121,-45.78,0.5422
+SERBP1,DOWN,cytoplasm,SERPINE1 mRNA Binding Protein 1,2.7400,2.5890,2.1410,-0.5982,-45.02,0.5498
+PTMA,DOWN,nucleus,Prothymosin-Alpha Chromatin,3.8720,3.6130,3.1750,-0.6978,-50.23,0.4977
+RRP9,DOWN,nucleus,U3 snoRNP Cleavage Factor,0.4430,0.3500,0.0040,-0.4385,-35.50,0.6450

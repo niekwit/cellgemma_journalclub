@@ -1,4 +1,4 @@
-gene	direction	delta_log_expr	observed_z	ko	in_pathway
+gene	direction	delta_log_expr	observed_z	ko	highlighted
 BLVRB	UP	0.7293	0.649333119392395	CUL2	FALSE
 ALAS2	UP	0.8005	0.8367147445678711	CUL2	FALSE
 GYPB	UP	0.7637	0.17438122630119324	CUL2	FALSE
