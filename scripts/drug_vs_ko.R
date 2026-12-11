@@ -67,6 +67,17 @@ pred_files <- str_split_1(opt$`pred-dirs`, ",") |>
   ) |>
   filter(!is.na(type))
 
+# Signatures are looked up by label (scan_signatures row names, Jaccard matrix
+# dimnames, plot factor levels), so duplicates would silently resolve to the
+# first prediction
+dup <- unique(pred_files$label[duplicated(pred_files$label)])
+if (length(dup) > 0) {
+  stop(
+    "The same prediction name appears more than once across --pred-dirs: ",
+    paste(dup, collapse = ", ")
+  )
+}
+
 preds <- pred_files |>
   mutate(
     sets = map2(file, label, function(f, lab) {
