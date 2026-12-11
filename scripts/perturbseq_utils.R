@@ -17,6 +17,14 @@ parse_args <- function(defaults) {
   args <- commandArgs(trailingOnly = TRUE)
   opts <- defaults
   positional <- args[!str_detect(args, "^--")]
+  if (length(positional) > 1) {
+    stop(
+      "Unexpected argument(s): ",
+      paste(positional[-1], collapse = " "),
+      "; only the h5ad path is positional, give the rest as ",
+      paste0("--", names(defaults), "=...", collapse = ", ")
+    )
+  }
   for (a in args[str_detect(args, "^--")]) {
     kv <- str_match(a, "^--([^=]+)=(.*)$")
     if (is.na(kv[1]) || !kv[2] %in% names(defaults)) {

@@ -67,6 +67,13 @@ ko_files <- bind_rows(
   )
 ) |>
   mutate(ko = map_chr(file, ko_from_file))
+dup_kos <- unique(ko_files$ko[duplicated(ko_files$ko)])
+if (length(dup_kos) > 0) {
+  stop(
+    "KOs found more than once in --pred-dir and --control-dir: ",
+    paste(dup_kos, collapse = ", ")
+  )
+}
 
 kos <- ko_files |>
   mutate(pert = map(ko, \(k) match_perturbation(ps, k))) |>
@@ -110,12 +117,16 @@ pred <- ko_files |>
   select(ko, data) |>
   unnest(data) |>
   filter(str_detect(gene, znf_regex))
+# Factor so that both directions get a column, even with no ZNF predictions in one
 pred_counts <- pred |>
+  mutate(direction = factor(direction, levels = c("UP", "DOWN"))) |>
   count(ko, direction) |>
   pivot_wider(
     names_from = direction,
     values_from = n,
-    names_prefix = "predicted_znf_"
+    names_prefix = "predicted_znf_",
+    names_expand = TRUE,
+    values_fill = 0L
   )
 
 summary <- kos |>
